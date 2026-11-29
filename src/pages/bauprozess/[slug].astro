@@ -26,7 +26,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 <ProjectDetail
   view="build"
-  crossLinkHref={guitar ? base + '/gitarren/' + guitar.id + '/' : undefined}
+  crossLinkHref={guitar ? base + '/gitarren/' + guitar.id + '/' : ''}
   crossLinkLabel="Zur Gitarrenseite – Galerie und Instrumentendetails"
   title={data.title}
   description={data.description}
