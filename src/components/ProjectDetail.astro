@@ -670,7 +670,16 @@ style="display: block; width: 100%; height: auto; max-height: 76vh; object-fit: 
               currentGroup.indexOf(trigger);
 
             showLightboxImage(currentIndex);
-            lightbox.showModal();
+            if (typeof lightbox.showModal === 'function') {
+              try {
+                lightbox.showModal();
+              } catch (error) {
+                // Fallback: show the dialog even if the browser rejects modal mode.
+                lightbox.setAttribute('open', '');
+              }
+            } else {
+              lightbox.setAttribute('open', '');
+            }
 
           });
 
