@@ -40,6 +40,7 @@ interface Props {
   backLabel: string;
 
   buildSteps?: BuildStep[];
+  gallery?: ProjectImage[];
 
   imageModules?: Record<string, any>;
 }
@@ -60,6 +61,7 @@ const {
   backLabel,
   buildTitle = 'Der Bau',
   buildSteps = [],
+  gallery = [],
   imageModules = {}
 } = Astro.props;
 
@@ -201,15 +203,14 @@ style="display: block; width: 100%; height: auto; max-height: 76vh; object-fit: 
       )}
 
 
-      {view === 'guitar' && renderedBuildSteps[0] && (
+      {view === 'guitar' && gallery.length > 0 && (
         <section class="finished-story" aria-labelledby="finished-title">
           <div class="finished-heading">
             <p class="eyebrow">Galerie</p>
             <h2 id="finished-title">{title} – das fertige Instrument</h2>
-            <p>Die Galerie zeigt Form, Materialien und Details des fertigen Instruments. Konstruktive Entscheidungen und einzelne Arbeitsschritte sind im Baubericht dokumentiert.</p>
           </div>
           <div class="finished-gallery">
-            {(renderedBuildSteps[0].images || []).map((image, imageIndex) => {
+            {gallery.map((image, imageIndex) => {
               const optimizedImage = resolveImage(image.src);
               if (!optimizedImage) return null;
               const imageAlt = image.alt || image.caption || title + ' – Detailansicht';
