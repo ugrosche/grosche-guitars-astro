@@ -451,7 +451,9 @@ figcaption,
   display: grid;
   grid-template-rows: minmax(0, 1fr) auto;
   width: 100%;
+  max-width: 1280px;
   height: 100%;
+  margin-inline: auto;
   padding: 48px 56px 12px;
   border-radius: var(--radius);
   background: #17130f;
@@ -1531,6 +1533,7 @@ main:not(.home) > h1 { font-family:Georgia,'Times New Roman',serif; font-size:cl
   background: rgb(25 20 16 / 20%);
 }
 .lightbox-close {
+  position: fixed;
   top: 14px;
   right: 16px;
   width: 38px;
