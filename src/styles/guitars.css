@@ -443,6 +443,10 @@ figcaption,
   overflow: hidden;
 }
 
+.lightbox[open] {
+  display: block;
+}
+
 .lightbox::backdrop {
   background: rgb(18 14 11 / 92%);
 }
