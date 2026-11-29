@@ -1,7 +1,7 @@
 backend:
   name: github
   repo: ugrosche/grosche-guitars-astro
-  branch: main
+  branch: redesign/structure-2026
 
 media_folder: /public/images
 public_folder: /images
@@ -87,62 +87,6 @@ collections:
             name: value
             widget: string
 
-      - label: Bauschritte
-        name: build_steps
-        widget: list
-        required: false
-        summary: "{{fields.title}}"
-
-        fields:
-
-          - label: Titel
-            name: title
-            widget: string
-
-          - label: Beschreibung
-            name: description
-            widget: markdown
-            required: false
-
-          - label: Darstellung
-            name: display
-            widget: select
-            default: gallery
-
-            options:
-              - label: Galerie
-                value: gallery
-
-              - label: Karussell
-                value: carousel
-
-              - label: Einzelbilder
-                value: single
-
-              - label: Redaktionelles Layout
-                value: editorial
-
-          - label: Bilder
-            name: images
-            widget: list
-            required: false
-
-            fields:
-
-              - label: Bild
-                name: src
-                widget: image
-
-              - label: Bildunterschrift
-                name: caption
-                widget: text
-                required: false
-
-              - label: Bildbeschreibung
-                name: alt
-                widget: string
-                required: false
-
       - label: Abschlussgalerie
         name: gallery
         widget: list
@@ -164,6 +108,117 @@ collections:
             widget: string
             required: false
 
+
+  # ============================================================
+  # BAUBERICHTE
+  # ============================================================
+
+  - name: buildReports
+    label: Bauberichte
+    label_singular: Baubericht
+    folder: src/content/build-reports
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} – {{guitar}}"
+
+    media_folder: "/src/assets/images/guitars/{{filename}}"
+    public_folder: "/src/assets/images/guitars/{{filename}}"
+
+    fields:
+      - label: Titel
+        name: title
+        widget: string
+
+      - label: Zugehörige Gitarre
+        name: guitar
+        widget: relation
+        collection: guitars
+        value_field: "{{slug}}"
+        search_fields:
+          - title
+        display_fields:
+          - title
+        required: false
+        hint: "Verknüpft den Baubericht mit einer Gitarrenseite."
+
+      - label: Reihenfolge
+        name: order
+        widget: number
+        value_type: int
+        min: 1
+        required: false
+
+      - label: Baujahr
+        name: year
+        widget: number
+        required: false
+
+      - label: Kurzbeschreibung
+        name: description
+        widget: text
+        required: false
+
+      - label: Titelbild
+        name: hero
+        widget: object
+        required: false
+        fields:
+          - label: Bild
+            name: src
+            widget: image
+          - label: Bildbeschreibung
+            name: alt
+            widget: string
+            required: false
+          - label: Bildunterschrift
+            name: description
+            widget: string
+            required: false
+
+      - label: Bauschritte
+        name: build_steps
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.title}}"
+        fields:
+          - label: Titel
+            name: title
+            widget: string
+          - label: Beschreibung
+            name: description
+            widget: markdown
+            required: false
+          - label: Darstellung
+            name: display
+            widget: select
+            default: gallery
+            options:
+              - label: Galerie
+                value: gallery
+              - label: Karussell
+                value: carousel
+              - label: Einzelbilder
+                value: single
+              - label: Redaktionelles Layout
+                value: editorial
+          - label: Bilder
+            name: images
+            widget: list
+            required: false
+            collapsed: true
+            fields:
+              - label: Bild
+                name: src
+                widget: image
+              - label: Bildunterschrift
+                name: caption
+                widget: text
+                required: false
+              - label: Bildbeschreibung
+                name: alt
+                widget: string
+                required: false
 
   # ============================================================
   # WERKSTATT
