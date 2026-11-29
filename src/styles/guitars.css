@@ -430,7 +430,7 @@ figcaption,
 }
 
 .lightbox {
-  display: block;
+  display: none;
   width: min(96vw, 1280px);
   max-width: 1280px;
   height: 96vh;
