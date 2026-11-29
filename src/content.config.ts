@@ -13,7 +13,7 @@ const buildReports = defineCollection({
   loader: glob({
     pattern: '**/*.md',
     base: './src/content/build-reports',
-    generateId: ({ entry }) => entry.replace(/\\.md$/, '')
+    generateId: ({ entry }) => entry.replace(/\.md$/, '')
   })
 });
 
