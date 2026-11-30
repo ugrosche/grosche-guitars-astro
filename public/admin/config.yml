@@ -175,6 +175,23 @@ collections:
             widget: string
             required: false
 
+      - label: Titelbild der Berichtsseite
+        name: detail_hero
+        widget: object
+        required: false
+        fields:
+          - label: Bild
+            name: src
+            widget: image
+          - label: Bildbeschreibung
+            name: alt
+            widget: string
+            required: false
+          - label: Bildunterschrift
+            name: description
+            widget: string
+            required: false
+
       - label: Bauschritte
         name: build_steps
         widget: list
