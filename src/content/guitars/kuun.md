@@ -8,7 +8,34 @@ hero:
   alt: ''
   description: ''
 specifications: []
-gallery: []
+gallery:
+  - src: /src/assets/images/guitars/kuun/2025-11-17 10.08.33.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/kuu/01.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/kuun/2025-11-17 10.09.27.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/kuun/2025-11-17 10.09.47.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/kuun/2025-11-17 10.10.49.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/kuun/2025-11-17 10.11.37.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/kuun/2025-11-17 10.12.20.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/kuun/2025-11-17 10.11.02.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/kuun/20241208_194854.jpg
+    caption: ''
+    alt: ''
 ---
 
 ## Eine Gitarre mit einer besonderen Geschichte
