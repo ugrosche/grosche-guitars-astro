@@ -1,16 +1,16 @@
 ---
-title: "Massari"
-guitar: "massari"
+title: Massari
+guitar: massari
 order: 1
 year: 2018
-description: "'Eine eigenständige Archtop-Gitarre, inspiriert von der Massari von Pagelli. Mit gewölbter Decke und Boden, ungewöhnlich geformten F-Löchern, schwebendem Tonabnehmer und einem selbst entwickelten Saitenhalter.'"
+description: test Eine eigenständige Archtop-Gitarre, inspiriert von der Massari von Pagelli. Mit gewölbter Decke und Boden, ungewöhnlich geformten F-Löchern, schwebendem Tonabnehmer und einem selbst entwickelten Saitenhalter.'
 hero:
   src: /src/assets/images/guitars/testgitarre/Massari2.jpg
   alt: Vollansicht
   description: ''
 build_steps:
   - title: Decke und Boden
-    description: 'Decke und Boden entstehen aus massiven Holzplatten. Beide werden gewölbt ausgearbeitet und anschließend auf ihre gewünschte Stärke gebracht. Besonders prägend ist die eigenständige Form der F-Löcher. Die Decke erhält eine X-Bebalkung, deren Steifigkeit ich durch wiederholtes Abklopfen kontrolliere.'
+    description: test Decke und Boden entstehen aus massiven Holzplatten. Beide werden gewölbt ausgearbeitet und anschließend auf ihre gewünschte Stärke gebracht. Besonders prägend ist die eigenständige Form der F-Löcher. Die Decke erhält eine X-Bebalkung, deren Steifigkeit ich durch wiederholtes Abklopfen kontrolliere.
     display: editorial
     images:
       - src: /src/assets/images/guitars/testgitarre/MDB01.jpg
@@ -98,7 +98,7 @@ build_steps:
         caption: Die Decke soll weder zu steif noch zu weich sein. Deshalb klopfe ich sie während der Bearbeitung regelmäßig ab und achte auf Veränderungen im Klang.
         alt: ''
   - title: Zargen
-    description: 'Die Zargen geben der Archtop ihre Kontur. Für das Biegen baue ich zunächst ein eigenes Biegeeisen. Hals- und Endklotz verbinden die beiden Zargen, Reifchen und zusätzliche Verstärkungsleisten stabilisieren den Korpus. Eine integrierte Armauflage und der Soundport ergänzen die ungewöhnliche Form.'
+    description: Die Zargen geben der Archtop ihre Kontur. Für das Biegen baue ich zunächst ein eigenes Biegeeisen. Hals- und Endklotz verbinden die beiden Zargen, Reifchen und zusätzliche Verstärkungsleisten stabilisieren den Korpus. Eine integrierte Armauflage und der Soundport ergänzen die ungewöhnliche Form.
     display: editorial
     images:
       - src: /src/assets/images/guitars/testgitarre/MZ01.jpg
@@ -141,7 +141,7 @@ build_steps:
         caption: Auch der Soundport bekommt ein Binding.
         alt: ''
   - title: Griffbrett
-    description: 'Das Griffbrett erhält ein Binding und klassische Punktmarkierungen auf der Oberseite. Kleine Hilfsvorrichtungen sorgen dafür, dass auch die seitlichen Dots sauber in einer Linie sitzen. Anschließend wird das Griffbrett aufgeleimt, bundiert und die Bundenden werden ausgearbeitet.'
+    description: Das Griffbrett erhält ein Binding und klassische Punktmarkierungen auf der Oberseite. Kleine Hilfsvorrichtungen sorgen dafür, dass auch die seitlichen Dots sauber in einer Linie sitzen. Anschließend wird das Griffbrett aufgeleimt, bundiert und die Bundenden werden ausgearbeitet.
     display: editorial
     images:
       - src: /src/assets/images/guitars/testgitarre/MGB01.jpg
@@ -254,7 +254,7 @@ build_steps:
         caption: Das Halsprofil wird ausgearbeitet.
         alt: ''
   - title: Korpus
-    description: 'Beim Zusammenfügen von Decke, Boden und Zargen zeigt sich, ob die zuvor gefertigten Bauteile exakt zueinander passen. Danach folgen die ausgeprägten Schrägen an Cutaway und Armauflage sowie die aufwendigen Binding-Verläufe. Gerade an den Übergängen ist sorgfältiges Anpassen gefragt – und eine kleine Fräserpanne gehört ebenfalls zur Baugeschichte.'
+    description: Beim Zusammenfügen von Decke, Boden und Zargen zeigt sich, ob die zuvor gefertigten Bauteile exakt zueinander passen. Danach folgen die ausgeprägten Schrägen an Cutaway und Armauflage sowie die aufwendigen Binding-Verläufe. Gerade an den Übergängen ist sorgfältiges Anpassen gefragt – und eine kleine Fräserpanne gehört ebenfalls zur Baugeschichte.
     display: editorial
     images:
       - src: /src/assets/images/guitars/testgitarre/MB01.jpg
@@ -330,7 +330,7 @@ build_steps:
         caption: Ähnliche Arbeiten an der Armauflage.
         alt: ''
   - title: Pickup
-    description: 'Der Tonabnehmer wird als Floating Pickup ausgeführt und sitzt nicht direkt auf der Decke. So bleibt deren Schwingungsverhalten möglichst unbeeinflusst. Ausgangspunkt ist ein P90-artiger Tonabnehmer, den ich mit einer eigenen Halterung und einer kleinen Platine für Lautstärke- und Tonregelung ergänze.'
+    description: Der Tonabnehmer wird als Floating Pickup ausgeführt und sitzt nicht direkt auf der Decke. So bleibt deren Schwingungsverhalten möglichst unbeeinflusst. Ausgangspunkt ist ein P90-artiger Tonabnehmer, den ich mit einer eigenen Halterung und einer kleinen Platine für Lautstärke- und Tonregelung ergänze.
     display: editorial
     images:
       - src: /src/assets/images/guitars/testgitarre/MPU01.jpg
@@ -352,7 +352,7 @@ build_steps:
         caption: So wird es später aussehen.
         alt: ''
   - title: Steg
-    description: 'Der Steg muss exakt auf die gewölbte Decke passen. Zunächst dient ein gekaufter Steg als Provisorium, um die Auflagefläche anzupassen. Anschließend entsteht der endgültige Steg mit möglichst geringem Gewicht – damit die Decke möglichst frei schwingen kann.'
+    description: Der Steg muss exakt auf die gewölbte Decke passen. Zunächst dient ein gekaufter Steg als Provisorium, um die Auflagefläche anzupassen. Anschließend entsteht der endgültige Steg mit möglichst geringem Gewicht – damit die Decke möglichst frei schwingen kann.
     display: editorial
     images:
       - src: /src/assets/images/guitars/testgitarre/MS01.jpg
@@ -386,7 +386,7 @@ build_steps:
         caption: Damit die Decke möglichst frei schwingen kann, halte ich den Steg so leicht wie möglich.
         alt: ''
   - title: Abschlussarbeiten
-    description: 'Zum Schluss werden Hals und Korpus verbunden, der Saitenhalter fertiggestellt und die Oberfläche mit Schellack aufgebaut. Beim ersten Probespiel zeigt sich, dass der Klang noch zu holzig und wenig resonant ist. Durch weiteres Ausarbeiten der Hohlkehle verändert sich das Ansprechverhalten deutlich. Nach den letzten Anpassungen folgen Lackierung, Elektrik und Setup.'
+    description: Zum Schluss werden Hals und Korpus verbunden, der Saitenhalter fertiggestellt und die Oberfläche mit Schellack aufgebaut. Beim ersten Probespiel zeigt sich, dass der Klang noch zu holzig und wenig resonant ist. Durch weiteres Ausarbeiten der Hohlkehle verändert sich das Ansprechverhalten deutlich. Nach den letzten Anpassungen folgen Lackierung, Elektrik und Setup.
     display: editorial
     images:
       - src: /src/assets/images/guitars/testgitarre/MAS00.jpg
@@ -423,7 +423,7 @@ build_steps:
         caption: Aus diesem Winkel ergibt sich, in welcher Höhe der Saitenhalter eingehängt wird.
         alt: ''
       - src: /src/assets/images/guitars/testgitarre/MAS20.jpg
-        caption: 'Beim ersten Probespiel klingt die Gitarre für mich noch zu „holzig“ und wenig resonant.'
+        caption: Beim ersten Probespiel klingt die Gitarre für mich noch zu „holzig“ und wenig resonant.
         alt: ''
       - src: /src/assets/images/guitars/testgitarre/MAS21.jpg
         caption: Deshalb dünne ich die Hohlkehle am Rand von Boden und Decke weiter aus.
@@ -455,7 +455,7 @@ build_steps:
       - src: /src/assets/images/guitars/testgitarre/MAS35.jpg
         caption: Vor dem Setup verlöte ich die Elektrik. Eine Pappschablone schützt dabei die fertige Decke.
         alt: ''
-build_intro: |
+build_intro: |-
   ## Entstehung und Arbeitsschritte
 
   Der Baubericht zeigt die Entstehung der Massari – von den gewölbten Platten für Decke und Boden bis zu Hals, Korpus, Tonabnehmer und Saitenhalter. Die Bilder dokumentieren die einzelnen Arbeitsschritte; die begleitenden Texte erklären die konstruktiven Überlegungen und die eigens entwickelten Hilfslösungen.
