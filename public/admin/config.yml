@@ -1,7 +1,7 @@
 backend:
   name: github
   repo: ugrosche/grosche-guitars-astro
-  branch: main
+  branch: integration/main-redesign-2026-11
 
 media_folder: /public/images
 public_folder: /images
