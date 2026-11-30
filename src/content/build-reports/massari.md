@@ -9,46 +9,6 @@ hero:
   alt: Vollansicht
   description: ''
 build_steps:
-  - title: Ansichten des fertigen Instruments
-    description: 'Die Galerie zeigt die fertige Archtop mit ihrer gewölbten Decke und dem eigenständigen Design. Die Entwicklung der Konstruktion und die Umsetzung der Details sind im Baubericht dokumentiert.'
-    display: gallery
-    images:
-      - src: /src/assets/images/guitars/testgitarre/Massari.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/testgitarre/03.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/testgitarre/04.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/testgitarre/05.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/testgitarre/06.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/testgitarre/07.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/testgitarre/08.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/testgitarre/09.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/testgitarre/11.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/testgitarre/12.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/testgitarre/13.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/testgitarre/14.jpg
-        caption: ''
-        alt: ''
   - title: Decke und Boden
     description: 'Decke und Boden entstehen aus massiven Holzplatten. Beide werden gewölbt ausgearbeitet und anschließend auf ihre gewünschte Stärke gebracht. Besonders prägend ist die eigenständige Form der F-Löcher. Die Decke erhält eine X-Bebalkung, deren Steifigkeit ich durch wiederholtes Abklopfen kontrolliere.'
     display: editorial
