@@ -2,7 +2,7 @@
 title: Massari
 order: 1
 year: 2018
-description: 'Eine eigenständige Archtop-Gitarre, inspiriert von der Massari von Pagelli. Mit gewölbter Decke und Boden, ungewöhnlich geformten F-Löchern, schwebendem Tonabnehmer und einem selbst entwickelten Saitenhalter.'
+description: test Eine eigenständige Archtop-Gitarre, inspiriert von der Massari von Pagelli. Mit gewölbter Decke und Boden, ungewöhnlich geformten F-Löchern, schwebendem Tonabnehmer und einem selbst entwickelten Saitenhalter.
 hero:
   src: /src/assets/images/guitars/testgitarre/Massari2.jpg
   alt: Vollansicht
