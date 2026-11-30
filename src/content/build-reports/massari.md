@@ -115,7 +115,7 @@ build_steps:
         caption: Da es dabei etwas verschmort riecht, verlege ich die Biegeversuche lieber nach draußen.
         alt: ''
       - src: /src/assets/images/guitars/testgitarre/MZ04.jpg
-        caption: Es ist immer wieder faszinierend: Nach einiger Zeit wird das Holz tatsächlich weich und lässt sich in die gewünschte Form biegen.
+        caption: 'Es ist immer wieder faszinierend: Nach einiger Zeit wird das Holz tatsächlich weich und lässt sich in die gewünschte Form biegen.'
         alt: ''
       - src: /src/assets/images/guitars/testgitarre/MZ05.jpg
         caption: Aus schmalen Fichtenleisten fertige ich die Reifchen.
@@ -292,7 +292,7 @@ build_steps:
         caption: Vor dem Schließen kommt noch ein kleiner Zettel in den Korpus – später ist er durch eines der F-Löcher zu sehen.
         alt: ''
       - src: /src/assets/images/guitars/testgitarre/MB13.jpg
-        caption: Nun wird der Korpus geschlossen: Decke und Boden werden mit dem Zargenkranz verleimt.
+        caption: 'Nun wird der Korpus geschlossen: Decke und Boden werden mit dem Zargenkranz verleimt.'
         alt: ''
       - src: /src/assets/images/guitars/testgitarre/MB14.jpg
         caption: Nachdem auch die Binding-Kanäle auf der Unterseite gefräst sind, leime ich die ersten Lagen an.
