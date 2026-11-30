@@ -8,7 +8,43 @@ hero:
   alt: Vollansicht
   description: ''
 specifications: []
-gallery: []
+gallery:
+  - src: /src/assets/images/guitars/testgitarre/Massari.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/testgitarre/03.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/testgitarre/04.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/testgitarre/05.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/testgitarre/06.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/testgitarre/07.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/testgitarre/08.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/testgitarre/09.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/testgitarre/11.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/testgitarre/12.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/testgitarre/13.jpg
+    caption: ''
+    alt: ''
+  - src: /src/assets/images/guitars/testgitarre/14.jpg
+    caption: ''
+    alt: ''
 ---
 
 
