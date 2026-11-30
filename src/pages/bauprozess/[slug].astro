@@ -20,7 +20,14 @@ const images = import.meta.glob(
 );
 const firstBuildStep = data.build_steps?.find((step) => step.images?.length);
 const firstBuildImage = firstBuildStep?.images?.[0];
-const heroImage = firstBuildImage?.src ? images[firstBuildImage.src]?.default : undefined;
+const detailHero = data.detail_hero;
+const heroImage = detailHero?.src
+  ? images[detailHero.src]?.default
+  : firstBuildImage?.src
+    ? images[firstBuildImage.src]?.default
+    : undefined;
+const heroAlt = detailHero?.alt || firstBuildImage?.alt || firstBuildStep?.title || data.title;
+const heroDescription = detailHero?.description || data.hero?.description;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
@@ -32,8 +39,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   description={data.description}
   year={data.year}
   heroImage={heroImage}
-  heroAlt={firstBuildImage?.alt || firstBuildStep?.title || data.title}
-  heroDescription={data.hero?.description}
+  heroAlt={heroAlt}
+  heroDescription={heroDescription}
   backHref={base + '/bauprozess/'}
   backLabel="Alle Bauberichte"
   buildTitle="Der Bau"
