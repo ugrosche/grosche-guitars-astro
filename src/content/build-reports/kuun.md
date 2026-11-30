@@ -1,11 +1,15 @@
 ---
-title: "Graveyard Oak"
-guitar: "kuun"
+title: Graveyard Oak
+guitar: kuun
 order: 5
 year: 2025
-description: "Handliche Wohnzimmer-Gitarre aus Hölzern mit Vorgeschichte"
+description: Handliche Wohnzimmer-Gitarre aus Hölzern mit Vorgeschichte
 hero:
   src: /src/assets/images/guitars/kuun/Kuun.jpg
+  alt: ''
+  description: ''
+detail_hero:
+  src: /src/assets/images/guitars/kuun/GOB20.jpg
   alt: ''
   description: ''
 build_steps:
@@ -328,7 +332,7 @@ build_steps:
       - src: /src/assets/images/guitars/kuun/GOF17.jpg
         caption: Nachdem auch der Hals seine glänzende Oberfläche erhalten hat, kann ich die Gitarre endgültig montieren.
         alt: ''
-build_intro: |
+build_intro: |-
   ## Entstehung und Arbeitsschritte
 
   Dieser Baubericht führt durch die Entstehung von Graveyard Oak – vom Aufarbeiten des wiederverwendeten Eichenholzes bis zur Montage und ersten Besaitung. Die Bilder halten die einzelnen Arbeitsschritte fest; die Texte erläutern, warum ich bestimmte Materialien und Konstruktionen gewählt habe und welche Lösungen sich während des Baus ergeben haben.
