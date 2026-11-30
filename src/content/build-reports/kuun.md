@@ -9,37 +9,6 @@ hero:
   alt: ''
   description: ''
 build_steps:
-  - title: 'Ansichten des fertigen Instruments'
-    description: ''
-    display: gallery
-    images:
-      - src: /src/assets/images/guitars/kuun/2025-11-17 10.08.33.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kuu/01.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kuun/2025-11-17 10.09.27.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kuun/2025-11-17 10.09.47.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kuun/2025-11-17 10.10.49.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kuun/2025-11-17 10.11.37.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kuun/2025-11-17 10.12.20.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kuun/2025-11-17 10.11.02.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kuun/20241208_194854.jpg
-        caption: ''
-        alt: ''
   - title: Decke und Boden
     description: Das ungewöhnliche Material bestimmt die Konstruktion von Anfang an. Die Eiche der ausgedienten Grabkreuze ist nicht in beliebig breiten, makellosen Brettern verfügbar. Deshalb muss ich die Bauteile aus den vorhandenen Stücken entwickeln und die Konstruktion an das Material anpassen. Der Boden wird mehrteilig aufgebaut; die Fugenleisten und die Balkenkonstruktion geben ihm anschließend Stabilität. Die Decke entsteht dagegen ganz klassisch aus Fichte.
     display: editorial
