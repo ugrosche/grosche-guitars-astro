@@ -5,9 +5,13 @@ order: 1
 year: 2018
 description: test Eine eigenständige Archtop-Gitarre, inspiriert von der Massari von Pagelli. Mit gewölbter Decke und Boden, ungewöhnlich geformten F-Löchern, schwebendem Tonabnehmer und einem selbst entwickelten Saitenhalter.'
 hero:
-  src: /src/assets/images/guitars/testgitarre/MAS00.jpg
+  src: /src/assets/images/guitars/testgitarre/Massari2.jpg
   alt: Vollansicht
   description: ''
+detail_hero:
+  src: /src/assets/images/guitars/testgitarre/MAS00.jpg
+  alt: Hals und Korpus werden zusammengefügt
+  description: Bei der „Hochzeit“ wird der Hals mit dem Korpus verleimt.
 build_steps:
   - title: Decke und Boden
     description: test Decke und Boden entstehen aus massiven Holzplatten. Beide werden gewölbt ausgearbeitet und anschließend auf ihre gewünschte Stärke gebracht. Besonders prägend ist die eigenständige Form der F-Löcher. Die Decke erhält eine X-Bebalkung, deren Steifigkeit ich durch wiederholtes Abklopfen kontrolliere.
