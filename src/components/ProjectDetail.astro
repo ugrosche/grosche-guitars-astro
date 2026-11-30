@@ -231,19 +231,19 @@ style="display: block; width: 100%; height: auto; max-height: 76vh; object-fit: 
         </section>
       )}
 
-      {view === 'build' && renderedBuildSteps.length > 1 && (
+      {view === 'build' && renderedBuildSteps.length > 0 && (
         <>
           <nav class="build-toc" aria-label="Inhaltsverzeichnis des Bauberichts">
             <p class="eyebrow">Entstehung</p>
             <h2>Arbeitsschritte und Entscheidungen</h2>
             <ol>
-              {renderedBuildSteps.slice(1).map((step, stepIndex) => (
+              {renderedBuildSteps.map((step, stepIndex) => (
                 <li><a href={`#bauabschnitt-${stepIndex + 1}`}>{step.title}</a></li>
               ))}
             </ol>
           </nav>
           <section class="build">
-            {renderedBuildSteps.slice(1).map((step, stepIndex) => {
+            {renderedBuildSteps.map((step, stepIndex) => {
               const display = 'editorial';
               const stepImages = step.images || [];
               return (
