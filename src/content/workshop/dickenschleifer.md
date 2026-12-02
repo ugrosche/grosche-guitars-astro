@@ -1,7 +1,7 @@
 ---
 title: Dickenschleifer
 order: 1
-description: Ein Dickenschleifer (auch Walzenschleifer oder Drum Sander genannt) ist eine stationäre Schleifmaschine in der Holzbearbeitung, mit der Werkstücke auf ein exaktes, gleichmäßiges Maß in der Dicke geschliffen werden können.
+description: Eine selbstgebaute Schleifmaschine, mit der ich Decken, Böden, Zargen und andere Werkstücke gleichmäßig auf die gewünschte Stärke kalibrieren kann.
 hero:
   src: /src/assets/images/workshop/dickenschleifer/DS15.jpg
   alt: ''
@@ -12,60 +12,60 @@ build_steps:
     display: carousel
     images:
       - src: /src/assets/images/workshop/dickenschleifer/DS01.jpg
-        caption: 'Das Ausgangsmaterial: Ein alter Rasenmähermotor, eine Welle, zwei Stehlager, Motorschalter und Multiplexreste.'
+        caption: Als Ausgangsmaterial dienen ein alter Rasenmähermotor, eine Welle, zwei Stehlager, ein Motorschalter und Multiplexreste.
         alt: ''
       - src: /src/assets/images/workshop/binding-jig/01.jpg
-        caption: Für die optimale Schleifgeschwindigkeit von ca. 300m/min wurde eine passende Riemenscheibe berechnet, entworfen und vom 3D Drucker erstellt.
+        caption: Für eine Schleifgeschwindigkeit von etwa 300 m/min habe ich die passende Riemenscheibe berechnet, konstruiert und anschließend im 3D-Druck hergestellt.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS03.jpg
-        caption: Das Gehäuse besteht aus Holzresten anderer Projekte.
+        caption: Das Gehäuse baue ich aus Holzresten, die bei anderen Projekten übrig geblieben sind.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS04.jpg
-        caption: Der Auflagetisch sollte sich auch unter Belastung nicht durchbiegen. Ein Stück Küchenarbeitsplatte ist stabil genug (Kochfeld-Ausschnitt).
+        caption: Der Auflagetisch darf sich auch unter Belastung nicht durchbiegen. Dafür eignet sich ein Reststück einer Küchenarbeitsplatte mit Kochfeldausschnitt.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS05.jpg
-        caption: Als Höhenverstellung dient ein Stück Gewindestange, geführt in einer Einschlagmutter im Holzrahmen. Eine Konter-Rändelmutter (hier nicht sichtbar) stellt sicher, dass sich bei Vibration nichts verstellt.
+        caption: Die Höhe stelle ich über eine Gewindestange ein, die in einer Einschlagmutter im Holzrahmen geführt wird. Eine Konter-Rändelmutter verhindert, dass sich die Einstellung durch Vibrationen verändert.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS07.jpg
-        caption: Das Schleifpapier wird später an den Enden der Schleifwalze mit kleinen Klemmblöcken gesichert.
+        caption: Das Schleifpapier wird an beiden Enden der Walze mit kleinen Klemmblöcken befestigt.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS09.jpg
-        caption: Nach der Montage wird die Walze aus Multiplexscheiben plan geraspelt und geschliffen.
+        caption: Nach der Montage richte ich die Walze aus den Multiplexscheiben mit Raspel und Schleifpapier plan ab.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS10.jpg
-        caption: Ein Betrieb ohne Staubabsaugung ist nicht empfehlenswert. Gut ist, wenn man dabei noch etwas Sicht auf das Werkstück hat. Deshalb kommt hier eine Haube aus Plexiglas zum Einsatz.
+        caption: Eine Staubabsaugung ist beim Betrieb unverzichtbar. Damit ich das Werkstück trotzdem im Blick behalte, erhält die Absaughaube ein Fenster aus Plexiglas.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS11.jpg
-        caption: Auch der Antriebsriemen bekommt eine Schutzabdeckung.
+        caption: Auch den Antriebsriemen versehe ich mit einer Schutzabdeckung.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS13.jpg
-        caption: Nachdem die Walze gleichmäßig plangeschliffen ist, kann das Klettband aufgeklebt werden.
+        caption: Nachdem die Walze gleichmäßig plan geschliffen ist, klebe ich das Klettband auf.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS14.jpg
-        caption: Als Finale wird das Klett-Schleifband aufgebracht und an den Enden mit den Klemmblöcken gesichert.
+        caption: Zum Abschluss bringe ich das Klett-Schleifband auf und sichere seine Enden mit den Klemmblöcken.
         alt: ''
   - title: Erster Probelauf
-    description: Einen Ahornkantel hatte ich für einen "bookmatched" Archtop-Boden an der Kreissäge aufgesägt.
+    description: Für den ersten Test verwende ich einen Ahornkantel, den ich an der Kreissäge für einen bookmatched Archtop-Boden aufgetrennt habe.
     display: carousel
     images:
       - src: /src/assets/images/workshop/dickenschleifer/DS16.jpg
-        caption: Die beiden Hälften im Rohzustand ...
+        caption: Die beiden aufgesägten Ahornhälften im Rohzustand.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS17.jpg
-        caption: ... und plan geschliffen
+        caption: Nach dem Kalibrieren sind beide Hälften gleichmäßig plan geschliffen.
         alt: ''
   - title: Weitere Einsatzbereiche
-    description: ''
+    description: Neben Decken, Böden und Zargen nutze ich den Dickenschleifer auch für kleinere Bauteile, bei denen eine gleichmäßige Materialstärke wichtig ist.
     display: carousel
     images:
       - src: /src/assets/images/workshop/dickenschleifer/DS18.jpg
-        caption: Hauptsächlich kalibriere ich mit der Maschine Holz für Böden, Decken und Zargen, welches mit der Kreissäge grob aufgetrennt wurde (hier z.B. aus einer Treppenstufe).
+        caption: Vor allem kalibriere ich damit Holz für Böden, Decken und Zargen, das ich zuvor an der Kreissäge grob aufgetrennt habe – hier beispielsweise aus einer Treppenstufe.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS19.jpg
-        caption: Auch Kopfplatten Rückseiten können leicht auf Sollstärke gebracht werden. Dabei entsteht automatisch die Wölbung für eine Volute.
+        caption: Auch die Rückseiten von Kopfplatten lassen sich damit auf die gewünschte Stärke bringen. Dabei entsteht zugleich die Wölbung für eine Volute.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS20.jpg
-        caption: Die "Flügel" an einem Steg sind mit der Schleifmaschine einfach herzustellen.
+        caption: Die seitlichen Flügel eines Stegs kann ich mit dem Dickenschleifer ebenfalls gleichmäßig ausarbeiten.
         alt: ''
       - src: /src/assets/images/workshop/dickenschleifer/DS21.jpg
         caption: ''
@@ -73,6 +73,6 @@ build_steps:
 gallery: []
 ---
 
-Beim Bau meiner Akustikgitarren müssen Decke, Boden und Zargen auf ihre jeweilige Sollstärke gebracht werden. Gerade bei den dünnen Hölzern möchte ich dabei möglichst kontrolliert arbeiten und nur wenig Material pro Durchgang abtragen.
+Beim Bau meiner Akustikgitarren müssen Decke, Boden und Zargen sehr genau auf ihre jeweilige Sollstärke gebracht werden. Gerade bei den dünnen Bauteilen möchte ich kontrolliert arbeiten und pro Durchgang nur wenig Material abtragen.
 
-Professionelle Dickenschleifmaschinen sind für diesen Zweck ideal, aber entsprechend teuer. Also lag der Eigenbau nahe. Aus verschiedenen DIY-Ideen entstand meine eigene Konstruktion, die mit weniger als 100 € Materialkosten auskommt.
+Professionelle Dickenschleifmaschinen sind dafür bestens geeignet, für den gelegentlichen Einsatz im eigenen Gitarrenbau aber eine größere Investition. Deshalb habe ich eine eigene Maschine aus vorhandenen Bauteilen und Restmaterial entwickelt. Die Konstruktion kostet weniger als 100 Euro und ermöglicht mir, auch größere Werkstücke gleichmäßig zu kalibrieren.
