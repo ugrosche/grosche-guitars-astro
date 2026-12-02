@@ -8,7 +8,7 @@ hero:
   description: ''
 build_steps:
   - title: Aufbau
-    description: ''
+    description: Die Maschine besteht aus einer Schleifwalze aus verleimten Multiplexscheiben, die von einem Rasenmähermotor angetrieben wird. Ein höhenverstellbarer Auflagetisch führt das Werkstück unter der Walze hindurch. Eine Absaughaube und die Abdeckung des Antriebsriemens ergänzen den Aufbau.
     display: carousel
     images:
       - src: /src/assets/images/workshop/dickenschleifer/DS01.jpg
