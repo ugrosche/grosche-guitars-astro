@@ -1,0 +1,52 @@
+/* Werkstattprojekte: Überschrift und Kurztext bilden einen gemeinsamen
+   Textblock links neben der Bildspalte. */
+.project-detail .build-step {
+  align-items: start;
+}
+
+.project-detail .build-step .build-step-copy {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: start;
+  min-width: 0;
+}
+
+.project-detail .build-step .chapter-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin: 0;
+}
+
+.project-detail .build-step .chapter-heading h3 {
+  margin: 0;
+}
+
+.project-detail .build-step .step-description {
+  display: block;
+  margin: 1rem 0 0;
+  min-width: 0;
+}
+
+.project-detail .build-step .step-description p:first-child {
+  margin-top: 0;
+}
+
+.project-detail .build-step .build-images-shell {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+  min-width: 0;
+  margin-top: 0;
+}
+
+@media (max-width: 760px) {
+  .project-detail .build-step .build-step-copy,
+  .project-detail .build-step .build-images-shell {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .project-detail .build-step .build-images-shell {
+    margin-top: .5rem;
+  }
+}

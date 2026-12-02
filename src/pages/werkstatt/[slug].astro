@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import ProjectDetail from '../../components/ProjectDetail.astro';
+import '../../styles/workshop-detail.css';
 
 export async function getStaticPaths() {
   const workshop = await getCollection('workshop');
@@ -55,7 +56,5 @@ function baseUrl(path) {
   buildSteps={data.build_steps || []}
   imageModules={images}
 >
-
   <Content />
-
 </ProjectDetail>

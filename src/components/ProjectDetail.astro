@@ -248,10 +248,12 @@ style="display: block; width: 100%; height: auto; max-height: 76vh; object-fit: 
               const stepImages = step.images || [];
               return (
                 <article class="build-step" id={`bauabschnitt-${stepIndex + 1}`}>
-                  <div class="chapter-heading"><span class="chapter-number">{String(stepIndex + 1).padStart(2, '0')}</span><h3>{step.title}</h3></div>
-                  {step.renderedDescription && (
-                    <div class="step-description" set:html={step.renderedDescription} />
-                  )}
+                  <div class="build-step-copy">
+                    <div class="chapter-heading"><span class="chapter-number">{String(stepIndex + 1).padStart(2, '0')}</span><h3>{step.title}</h3></div>
+                    {step.renderedDescription && (
+                      <div class="step-description" set:html={step.renderedDescription} />
+                    )}
+                  </div>
                   {stepImages.length > 0 && (
                     <div class="build-images-shell">
                       <div class="build-images build-images-editorial">
