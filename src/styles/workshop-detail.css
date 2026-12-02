@@ -8,9 +8,9 @@
 
 .project-detail .build-step .step-description {
   grid-column: 1;
-  grid-row: 1 / span 2;
+  grid-row: 2;
   align-self: start;
-  margin-top: 3.2rem;
+  margin-top: 0;
   min-width: 0;
 }
 
@@ -26,8 +26,5 @@
   .project-detail .build-step .build-images-shell {
     grid-column: 1;
     grid-row: auto;
-  }
-  .project-detail .build-step .step-description {
-    margin-top: 0;
   }
 }
