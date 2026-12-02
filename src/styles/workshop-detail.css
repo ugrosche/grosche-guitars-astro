@@ -1,0 +1,29 @@
+/* Werkstattprojekte: Überschrift und Beschreibung in getrennten Grid-Zeilen.
+   Verhindert, dass mehrzeilige Kapitelüberschriften den Text überlagern. */
+.project-detail .build-step .chapter-heading {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.project-detail .build-step .step-description {
+  grid-column: 1;
+  grid-row: 2;
+  margin-top: 0;
+  min-width: 0;
+}
+
+.project-detail .build-step .build-images-shell {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  .project-detail .build-step .chapter-heading,
+  .project-detail .build-step .step-description,
+  .project-detail .build-step .build-images-shell {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
