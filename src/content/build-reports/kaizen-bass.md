@@ -6,7 +6,7 @@ year: 2019
 description: Bass mit Formexperimenten
 hero:
   src: /src/assets/images/guitars/kaizen-bass/Startbild.jpg
-  alt: Das Material für den Bass
+  alt: Das Material für den Bass und die Startnummer für einen Bauwettbewerb
   description: ''
 detail_hero: null
 build_steps:
