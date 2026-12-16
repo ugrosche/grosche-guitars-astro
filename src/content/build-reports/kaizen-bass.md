@@ -76,4 +76,56 @@ build_steps:
       - src: /src/assets/images/guitars/kaizen-bass/KGB14.jpg
         caption: ''
         alt: ''
+  - title: Hals
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/kaizen-bass/KN01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN08.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN09.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN10.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN11.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN12.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN13.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN14.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN15.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KN16.jpg
+        caption: ''
+        alt: ''
 ---
