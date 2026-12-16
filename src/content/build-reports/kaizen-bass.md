@@ -116,9 +116,6 @@ build_steps:
       - src: /src/assets/images/guitars/kaizen-bass/KN12.jpg
         caption: ''
         alt: ''
-      - src: /src/assets/images/guitars/kaizen-bass/KN13.jpg
-        caption: ''
-        alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN14.jpg
         caption: ''
         alt: ''
