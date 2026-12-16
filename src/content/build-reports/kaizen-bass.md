@@ -5,8 +5,8 @@ order: 2
 year: 2019
 description: Bass mit Formexperimenten
 hero:
-  src: /src/assets/images/guitars/kaizen-bass/Kaizen2.jpg
-  alt: ''
+  src: /src/assets/images/guitars/kaizen-bass/Startbild.jpg
+  alt: Das Material für den Bass
   description: ''
 detail_hero: null
 build_steps:
