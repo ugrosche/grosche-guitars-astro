@@ -15,17 +15,17 @@ build_steps:
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KPT01.jpg
-        caption: ''
-        alt: Um die geplante Korpusform voarb zu testen, habe ich ein Modell in halber Größe hergestellt.
+        caption: Um die geplante Korpusform voarb zu testen, habe ich ein Modell in halber Größe hergestellt.
+        alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPT02.jpg
-        caption: ''
-        alt: Die Außenform wurde gehobelt
+        caption: Die Außenform wurde gehobelt
+        alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPT03.jpg
-        caption: ''
-        alt: Im Streiflicht erkennt man die Wölbungen gut
+        caption: Im Streiflicht erkennt man die Wölbungen gut
+        alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPT04.jpg
-        caption: ''
-        alt: Hier ist die keilförmige Korpusform zu erkennen
+        caption: Hier ist die keilförmige Korpusform zu erkennen
+        alt: ''
   - title: Koprus
     description: Hier kommen noch die Korpus-Bilder
     display: gallery
