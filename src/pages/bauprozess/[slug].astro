@@ -12,6 +12,16 @@ export async function getStaticPaths() {
 
 const { report } = Astro.props;
 const data = report.data;
+
+if (report.id === 'kaizen-bass') {
+  console.log('[DIAG Kaizen build_steps]', JSON.stringify({
+    dataKeys: Object.keys(data),
+    buildStepsType: typeof data.build_steps,
+    buildStepsIsArray: Array.isArray(data.build_steps),
+    buildStepsCount: Array.isArray(data.build_steps) ? data.build_steps.length : null,
+    buildStepTitles: Array.isArray(data.build_steps) ? data.build_steps.map((step) => step.title) : null
+  }));
+}
 const guitars = await getCollection('guitars');
 const guitar = guitars.find((entry) => entry.id === data.guitar);
 const images = import.meta.glob(
