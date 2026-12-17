@@ -125,4 +125,66 @@ build_steps:
       - src: /src/assets/images/guitars/kaizen-bass/KN16.jpg
         caption: ''
         alt: ''
+  - title: Pickup
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/kaizen-bass/KPU01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KPU02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KPU03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KPU04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KPU05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KPU06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KPU07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KPU08.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KPU09.jpg
+        caption: ''
+        alt: ''
+  - title: Brücke/Saitenhalter
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/kaizen-bass/KB01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KB02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KB03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KB04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KB05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KB06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KB07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KB08.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KB09.jpg
+        caption: ''
+        alt: ''
 ---
