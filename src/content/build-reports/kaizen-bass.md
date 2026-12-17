@@ -187,4 +187,106 @@ build_steps:
       - src: /src/assets/images/guitars/kaizen-bass/KB09.jpg
         caption: ''
         alt: ''
+  - title: Griffbrettverlängerung
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/kaizen-bass/KGV01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KGV02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KGV03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KGV04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KGV05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KGV06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KGV07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KGV08.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KGV09.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KGV10.jpg
+        caption: ''
+        alt: ''
+  - title: Knöpfe
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/kaizen-bass/KK01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KK02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KK03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KK04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KK05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KK06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KK07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KK08.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KK09.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KK10.jpg
+        caption: ''
+        alt: ''
+  - title: Endmontage
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/kaizen-bass/KAA01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KAA02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KAA03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KAA04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KAA05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KAA06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KAA07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KAA08.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KAA09.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KAA10.jpg
+        caption: ''
+        alt: ''
 ---
