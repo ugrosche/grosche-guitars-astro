@@ -91,7 +91,7 @@ build_steps:
         caption: Anschließend verleime ich Ober- und Unterseite miteinander.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-02 19.15.48.jpg
-        caption: Am Rohkorpus prüfe ich die Passung mit der sogenannten „Schwebeprobe“: Der Hals muss so stramm in der Halstasche sitzen, dass die Verbindung das Gewicht des Korpus auch ohne Verschraubung hält.
+        caption: 'Am Rohkorpus prüfe ich die Passung mit der sogenannten „Schwebeprobe“: Der Hals muss so stramm in der Halstasche sitzen, dass die Verbindung das Gewicht des Korpus auch ohne Verschraubung hält.'
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-05 18.01.41.jpg
         caption: Die Elektronikabdeckungen versehe ich mit Magneten. So sind später keine Befestigungsschrauben sichtbar.
