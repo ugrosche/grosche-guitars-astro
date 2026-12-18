@@ -149,46 +149,46 @@ build_steps:
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KGB01.jpg
-        caption: ''
+        caption: Ausgangsmaterial ist schwarz gefärbter Bambus. Die berechnete Bundierung wird aufgeklebt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB02.jpg
-        caption: ''
+        caption: Mit einer Sägeführung werden die Bundschlitze eingesägt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB03.jpg
-        caption: ''
+        caption: Die Sägeführung besteht aus einer Grundplatte, einem Alu-Profil, ein paar Magneten und einer Flügelmutter-Verschraubung.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB04.jpg
-        caption: ''
+        caption: Mit dem Radius-Schleifklotz wird die Griffbrett-Wölbung eingeschliffen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB05.jpg
-        caption: ''
+        caption: Alu-Drahtsücke dienen als Bundmarkierungen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB06.jpg
-        caption: ''
+        caption: Seitlich wird noch ein Streifen angeleimt, um die seitlichen Bundschlitze abzudecken.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB07.jpg
-        caption: ''
+        caption: Der Bunddraht wird abgelängt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB08.jpg
-        caption: ''
+        caption: Das Griffbrett wird mit dem Hals verleimt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB09.jpg
-        caption: ''
+        caption: Die Bünde müssen an den Enden ausgeklinkt werden. Das erledige ich mit einer Feile auf einem Hilfsklötzchen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB10.jpg
-        caption: ''
+        caption: Das Einhämmern der Bünde muss sofort sitzen. Wenn der Bunddraht zurück federt, kann es Aussplitterungen geben, wie hier im Bild.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB11.jpg
-        caption: ''
+        caption: Als Beilage zum Einhämmern dient ein Hartholz-Klötzchen mit Griffbrett-Radius.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB12.jpg
-        caption: ''
+        caption: Wenn alle Bünde eingehämmert sind, prüfe ich mit einem Papierschnipsel, ob es noch Lücken zwischen Bund und Griffbrett gibt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB13.jpg
-        caption: ''
+        caption: Dann werden die Bundenden sauber abgeschrägt und etwas verrundet.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB14.jpg
-        caption: ''
+        caption: Danach erfolgt das endgültige Abrichten der Bünde.
         alt: ''
   - title: Hals
     description: ''
