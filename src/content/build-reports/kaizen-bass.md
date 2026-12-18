@@ -3,7 +3,7 @@ title: Kaizen Bass
 guitar: kaizen-bass
 order: 2
 year: 2019
-description: Bass mit Formexperimenten
+description: ''
 hero:
   src: /src/assets/images/guitars/kaizen-bass/Startbild.jpg
   alt: Das Material für den Bass und die Startnummer für einen Bauwettbewerb
@@ -31,124 +31,118 @@ build_steps:
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/2019-02-05 19.16.35.jpg
-        caption: ''
+        caption: Die sägerauen Korpuskantel werden mit dem "Frässchlitten" plan gefräst.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-02-16 18.41.45-1.jpg
-        caption: ''
+        caption: Um die keilform zu erhalten, werden die Kantel auf der Kreissäge schräg eingesägt. Das Mittelstück muss von Hand gesägt werden, da die Schnittiefe der Kreissäge nicht ausreicht.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-16 14.52.58.jpg
-        caption: ''
+        caption: Für saubere Verleimkanten fräse ich die Stücke am Frästisch mit Anschlag.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-16 16.18.03.jpg
-        caption: ''
+        caption: Dann werden die Stücke verleimt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-20 20.18.01.jpg
-        caption: ''
+        caption: Die Keilform ist schon grob zu erkennen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-21 18.57.07.jpg
-        caption: ''
+        caption: Die Oberseite wird mit dem Hobel grob planiert.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-26 18.26.22.jpg
-        caption: ''
+        caption: Dann werden die Fräsungen für die Halstasche und die Pickups mit einer Frässchablone aus aufgeklemmten Holzstücken angefertigt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-26 18.50.32.jpg
-        caption: ''
+        caption: Mein erstes Schablonenfräsen ist nicht sehr sauber, aber ausreichend.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-01 20.08.33.jpg
-        caption: ''
+        caption: Nach den restlichen Fräsungen zeichne ich die die Linien für die Pickup-Abdeckungen an. Sie sollen den "Strahlen" der Fächerbundierung folgen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-02 18.46.19.jpg
-        caption: ''
+        caption: Mit der Japansäge und mangetgeführtem Anschlag gelingen diese Schnitte sauber.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-02 18.52.08.jpg
-        caption: ''
+        caption: Damit ist die Oberseite fertig.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-11 19.14.45.jpg
-        caption: ''
+        caption: Es folgt das Elektronik-Fach. Zunächst etwas vorbohren ...
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-13 17.10.51.jpg
-        caption: ''
+        caption: Danach wird wieder mit einer Schablone gefräst.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-13 17.14.54.jpg
-        caption: ''
+        caption: Korpus-Ober und -Unterseite haben jetzt die Kammern für die Elektronik.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-23 21.54.35.jpg
-        caption: ''
+        caption: Das Elektonik-Fach bekommt drei Deckel, die als optisches Element fungieren sollen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-26 19.28.25.jpg
-        caption: ''
+        caption: Die Seiten der Deckel bekommen ein Kontrastfurnier.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-27 16.32.32.jpg
-        caption: ''
+        caption: Auch der Korpus-Teil bekommt dieses Furnier.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-29 19.22.05.jpg
-        caption: ''
+        caption: Die Spalte sind für Handarbeit akzeptabel.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-01 19.26.47.jpg
-        caption: ''
+        caption: Das Elektronik-Fach wird noch mit Kupferfolie ausgekleidet. die langen Streifen in die Korpusmitte sollen später den Kontakt für die Saitenerdung bei der Montage der Brücke herstellen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-01 19.36.22.jpg
-        caption: ''
+        caption: Dann werden ober- und Unterseite verleimt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-02 19.15.48.jpg
-        caption: ''
+        caption: Am rohen Korpus wird die "Schwebeprobe" durchgeführt. Der Hals sollte stramm in der Halstasche sitzen, so dass die Verbindung das Korpusgewicht ohne Verschraubung hält.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-05 18.01.41.jpg
-        caption: ''
+        caption: Die Abdeckungen der Elektronik bekommen Magneten, so dass später keine Schrauben zu sehen sind.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-05 19.28.22.jpg
-        caption: ''
+        caption: Dann wird die die Wölbung in den Korpus gehobelt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-11 15.46.30.jpg
-        caption: ''
+        caption: Um die Deckel beim Hobeln zu befestigen, nutze ich die Schnittreste des Korpus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-11 18.18.47.jpg
-        caption: ''
+        caption: Dann werden die Taschen für die weiteren Teile ausgearbeitet.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-18 16.56.05.jpg
-        caption: ''
+        caption: Um den Halswinkel noch etwas anzupassen, fertige eine keilförmige Einlage.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-18 17.01.31.jpg
-        caption: ''
+        caption: Sie wird in die Halstasche eingeleimt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-26 12.33.28.jpg
-        caption: ''
+        caption: Dann wird der Korpus geschliffen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-26 16.26.19.jpg
-        caption: ''
+        caption: Ein Positionstest der Knöpfe.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-06-15 17.35.27.jpg
-        caption: ''
+        caption: Damit ist der Korpus fast fertig.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-08-09 17.25.02.jpg
-        caption: ''
+        caption: Es fehlt noch das Loch für die Klinkenbuchse. Leider ist der Bohrer hier verlaufen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-08-10 20.14.48.jpg
-        caption: ''
+        caption: Um diesen Fehler zu kaschieren, fertige ich ein rundes Füllstück.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-08-11 13.27.47.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kaizen-bass/2019-08-12 16.50.57.jpg
-        caption: ''
+        caption: Dieser "Stöpsel" kommt in das Loch, nachdem es gleichmäßig erweitert ist.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-08-12 18.57.06.jpg
-        caption: ''
+        caption: So passt es besser.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-08-30 18.21.54.jpg
-        caption: ''
+        caption: Eine Idee war, die Zwischenteile mit einem Kontrastfurnier zu verzieren. Das habe ich jedoch wieder verworfen, um die Gesamtoptik nicht zu verwässern.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-09-08 19.32.34.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kaizen-bass/2019-09-08 19.32.34.jpg
-        caption: ''
+        caption: Nach dem Feinschliff folgt ein dünner Lackauftrag mit Lappen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-09-11 21.13.45.jpg
-        caption: ''
+        caption: Mit eiber Stricliste stelle ich sicher das ich alle Stellen gleich oft behandele.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-09-12 19.57.53.jpg
-        caption: ''
+        caption: Die Korpusteile sind damit fertig.
         alt: ''
   - title: Griffbrett
     description: ''
