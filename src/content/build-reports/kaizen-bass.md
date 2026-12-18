@@ -26,10 +26,130 @@ build_steps:
       - src: /src/assets/images/guitars/kaizen-bass/KPT04.jpg
         caption: Hier ist die keilförmige Korpusform zu erkennen
         alt: ''
-  - title: Koprus
-    description: Hier kommen noch die Korpus-Bilder
+  - title: Korpus
+    description: ''
     display: gallery
-    images: []
+    images:
+      - src: /src/assets/images/guitars/kaizen-bass/2019-02-05 19.16.35.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-02-16 18.41.45-1.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-03-16 14.52.58.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-03-16 16.18.03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-03-20 20.18.01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-03-21 18.57.07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-03-26 18.26.22.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-03-26 18.50.32.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-04-01 20.08.33.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-04-02 18.46.19.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-04-02 18.52.08.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-04-11 19.14.45.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-04-13 17.10.51.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-04-13 17.14.54.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-04-23 21.54.35.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-04-26 19.28.25.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-04-27 16.32.32.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-04-29 19.22.05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-05-01 19.26.47.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-05-01 19.36.22.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-05-02 19.15.48.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-05-05 18.01.41.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-05-05 19.28.22.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-05-11 15.46.30.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-05-11 18.18.47.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-05-18 16.56.05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-05-18 17.01.31.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-05-26 12.33.28.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-05-26 16.26.19.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-06-15 17.35.27.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-08-09 17.25.02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-08-10 20.14.48.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-08-11 13.27.47.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-08-12 16.50.57.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-08-12 18.57.06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-08-30 18.21.54.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-09-08 19.32.34.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-09-08 19.32.34.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-09-11 21.13.45.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/2019-09-12 19.57.53.jpg
+        caption: ''
+        alt: ''
   - title: Griffbrett
     description: ''
     display: gallery
