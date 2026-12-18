@@ -334,70 +334,70 @@ build_steps:
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KK01.jpg
-        caption: ''
+        caption: Die Knöpfe fertige ich ebenfalls aus dem schwarzen Bambus-Material.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK02.jpg
-        caption: ''
+        caption: Zuerst wird ie Vertiefung gebohrt, welche später die Befestigungsmutter verdeckt. Dann bohre ich M6 Gewindeloch und säge die Form grob aus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK03.jpg
-        caption: ''
+        caption: mit einem Gewindestift spanne ich die Knöpfe in die Ständerbohrmaschine und raspele sie rund.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK04.jpg
-        caption: ''
+        caption: Die grobe Form ist bereits erkennbar.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK05.jpg
-        caption: ''
+        caption: Die Markierungspunkte bestehen aus dem gleichen Alu-Draht wie die Griffbrettmarkierungen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK06.jpg
-        caption: ''
+        caption: Die kleine Bohrhilfe im Hintergrund stellt sicher, dass die Markierungen den gleichen Abstand zum Rand haben.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK07.jpg
-        caption: ''
+        caption: Dann werden die Knöpfe mit immer feinerem Schleifmaterial auf Hochglanz gebracht
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK08.jpg
-        caption: ''
+        caption: Die Außenseiten sind fertig
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK09.jpg
-        caption: ''
+        caption: Das Innenloch muss noch auf 6mm aufgebohrt werden. Um die Knöpfe sicher zu halten, gibt es eine kleine Einspannhilfe.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK10.jpg
-        caption: ''
+        caption: Erste Anprobe.
         alt: ''
   - title: Endmontage
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KAA01.jpg
-        caption: ''
+        caption: Die reinen Holzteile sind schnell montiert.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA02.jpg
-        caption: ''
+        caption: Für die Saitenhalter habe ich kleine Erdungsdrähte verlegt. Damit diese Kontakt mit den Saitenhaltern bekommen, musste ich diese etwas anschleifen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA03.jpg
-        caption: ''
+        caption: Dann wird die Elektronik verlötet.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA04.jpg
-        caption: ''
+        caption: Ein Deckel bekommt das Typenschild.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA04a.jpg
-        caption: ''
+        caption: Die Pickups werden durch Moosgummipolster hochgedrückt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA05.jpg
-        caption: ''
+        caption: Montage der Mechaniken
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA06.jpg
-        caption: ''
+        caption: Die erste Besaitung
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA07.jpg
-        caption: ''
+        caption: Ein Sattel muss noch angefertigt werden.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA08.jpg
-        caption: ''
+        caption: Mit dem passenden Rohling ist das schnell erledigt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA09.jpg
-        caption: ''
+        caption: Auch Gurtpinne dürfen nicht fehlen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA10.jpg
-        caption: ''
+        caption: In einem Amateur-Gitarrenbauwettbewerb konnte sich der Bass gegen ca. 20 Mitbewerber durchsetzen.
         alt: ''
 ---
