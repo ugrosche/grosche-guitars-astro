@@ -271,6 +271,9 @@ build_steps:
       - src: /src/assets/images/guitars/kaizen-bass/KAA04.jpg
         caption: ''
         alt: ''
+      - src: /src/assets/images/guitars/kaizen-bass/KAA04a.jpg
+        caption: ''
+        alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA05.jpg
         caption: ''
         alt: ''
