@@ -15,389 +15,389 @@ build_steps:
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KPT01.jpg
-        caption: Um die geplante Korpusform voarb zu testen, habe ich ein Modell in halber Größe hergestellt.
+        caption: Um die geplante Korpusform vorab zu testen, fertige ich ein Modell im halben Maßstab an.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPT02.jpg
-        caption: Die Außenform wurde gehobelt
+        caption: Die Außenkontur arbeite ich mit dem Hobel aus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPT03.jpg
-        caption: Im Streiflicht erkennt man die Wölbungen gut
+        caption: Im Streiflicht sind die ausgearbeiteten Wölbungen gut zu erkennen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPT04.jpg
-        caption: Hier ist die keilförmige Korpusform zu erkennen
+        caption: Hier wird die keilförmige Korpusform deutlich.
         alt: ''
   - title: Korpus
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/2019-02-05 19.16.35.jpg
-        caption: Die sägerauen Korpuskantel werden mit dem "Frässchlitten" plan gefräst.
+        caption: Die sägerauen Korpuskanteln fräse ich mit dem „Frässchlitten“ plan.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-02-16 18.41.45-1.jpg
-        caption: Um die keilform zu erhalten, werden die Kantel auf der Kreissäge schräg eingesägt. Das Mittelstück muss von Hand gesägt werden, da die Schnittiefe der Kreissäge nicht ausreicht.
+        caption: Um die Keilform zu erhalten, säge ich die Kanteln auf der Kreissäge schräg ein. Das Mittelstück muss ich von Hand sägen, da die Schnitttiefe der Kreissäge nicht ausreicht.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-16 14.52.58.jpg
-        caption: Für saubere Verleimkanten fräse ich die Stücke am Frästisch mit Anschlag.
+        caption: Für saubere Verleimkanten bearbeite ich die Stücke am Frästisch mit einem Anschlag.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-16 16.18.03.jpg
-        caption: Dann werden die Stücke verleimt.
+        caption: Anschließend verleime ich die einzelnen Stücke.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-20 20.18.01.jpg
-        caption: Die Keilform ist schon grob zu erkennen.
+        caption: Die Keilform ist bereits zu erkennen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-21 18.57.07.jpg
-        caption: Die Oberseite wird mit dem Hobel grob planiert.
+        caption: Die Oberseite richte ich zunächst grob mit dem Hobel ab.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-26 18.26.22.jpg
-        caption: Dann werden die Fräsungen für die Halstasche und die Pickups mit einer Frässchablone aus aufgeklemmten Holzstücken angefertigt.
+        caption: Die Ausfräsungen für Halstasche und Pickups stelle ich mithilfe einer einfachen Schablone aus aufgespannten Holzstücken her.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-03-26 18.50.32.jpg
-        caption: Mein erstes Schablonenfräsen ist nicht sehr sauber, aber ausreichend.
+        caption: Das Ergebnis meines ersten Schablonenfräsens ist noch nicht ganz sauber, erfüllt aber seinen Zweck.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-01 20.08.33.jpg
-        caption: Nach den restlichen Fräsungen zeichne ich die die Linien für die Pickup-Abdeckungen an. Sie sollen den "Strahlen" der Fächerbundierung folgen.
+        caption: Nach den weiteren Fräsarbeiten zeichne ich die Linien für die Pickup-Abdeckungen an. Sie sollen dem Verlauf der „Strahlen“ der Fächerbundierung folgen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-02 18.46.19.jpg
-        caption: Mit der Japansäge und mangetgeführtem Anschlag gelingen diese Schnitte sauber.
+        caption: Mit der Japansäge und einem magnetgeführten Anschlag gelingen mir saubere Schnitte.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-02 18.52.08.jpg
-        caption: Damit ist die Oberseite fertig.
+        caption: Damit ist die Bearbeitung der Oberseite abgeschlossen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-11 19.14.45.jpg
-        caption: Es folgt das Elektronik-Fach. Zunächst etwas vorbohren ...
+        caption: Als Nächstes folgt das Elektronikfach. Zunächst bohre ich die Eckpunkte vor.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-13 17.10.51.jpg
-        caption: Danach wird wieder mit einer Schablone gefräst.
+        caption: Anschließend fräse ich die Aussparung mithilfe einer Schablone aus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-13 17.14.54.jpg
-        caption: Korpus-Ober und -Unterseite haben jetzt die Kammern für die Elektronik.
+        caption: Ober- und Unterseite des Korpus haben nun ihre Elektronikfächer.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-23 21.54.35.jpg
-        caption: Das Elektonik-Fach bekommt drei Deckel, die als optisches Element fungieren sollen.
+        caption: Das Elektronikfach erhält drei Deckel, die zugleich als Gestaltungselement dienen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-26 19.28.25.jpg
-        caption: Die Seiten der Deckel bekommen ein Kontrastfurnier.
+        caption: Die Seiten der Deckel versehe ich mit einem kontrastierenden Furnier.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-27 16.32.32.jpg
-        caption: Auch der Korpus-Teil bekommt dieses Furnier.
+        caption: Auch das entsprechende Korpusteil erhält dieses Furnier.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-04-29 19.22.05.jpg
-        caption: Die Spalte sind für Handarbeit akzeptabel.
+        caption: Die verbleibenden Spalten sind für eine handwerkliche Arbeit akzeptabel.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-01 19.26.47.jpg
-        caption: Das Elektronik-Fach wird noch mit Kupferfolie ausgekleidet. die langen Streifen in die Korpusmitte sollen später den Kontakt für die Saitenerdung bei der Montage der Brücke herstellen.
+        caption: Das Elektronikfach kleide ich zusätzlich mit Kupferfolie aus. Die langen Folienstreifen in der Korpusmitte stellen später bei der Montage der Brücke den Kontakt zur Saitenerdung her.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-01 19.36.22.jpg
-        caption: Dann werden ober- und Unterseite verleimt.
+        caption: Anschließend verleime ich Ober- und Unterseite miteinander.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-02 19.15.48.jpg
-        caption: Am rohen Korpus wird die "Schwebeprobe" durchgeführt. Der Hals sollte stramm in der Halstasche sitzen, so dass die Verbindung das Korpusgewicht ohne Verschraubung hält.
+        caption: Am Rohkorpus prüfe ich die Passung mit der sogenannten „Schwebeprobe“: Der Hals muss so stramm in der Halstasche sitzen, dass die Verbindung das Gewicht des Korpus auch ohne Verschraubung hält.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-05 18.01.41.jpg
-        caption: Die Abdeckungen der Elektronik bekommen Magneten, so dass später keine Schrauben zu sehen sind.
+        caption: Die Elektronikabdeckungen versehe ich mit Magneten. So sind später keine Befestigungsschrauben sichtbar.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-05 19.28.22.jpg
-        caption: Dann wird die die Wölbung in den Korpus gehobelt.
+        caption: Anschließend arbeite ich die Wölbung des Korpus mit dem Hobel heraus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-11 15.46.30.jpg
-        caption: Um die Deckel beim Hobeln zu befestigen, nutze ich die Schnittreste des Korpus.
+        caption: Zum Fixieren der Deckel während des Hobelns verwende ich die Schnittreste des Korpus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-11 18.18.47.jpg
-        caption: Dann werden die Taschen für die weiteren Teile ausgearbeitet.
+        caption: Anschließend arbeite ich die Aussparungen für die weiteren Bauteile aus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-18 16.56.05.jpg
-        caption: Um den Halswinkel noch etwas anzupassen, fertige eine keilförmige Einlage.
+        caption: Um den Halswinkel anzupassen, fertige ich eine keilförmige Einlage an.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-18 17.01.31.jpg
-        caption: Sie wird in die Halstasche eingeleimt.
+        caption: Diese leime ich in die Halstasche ein.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-26 12.33.28.jpg
-        caption: Dann wird der Korpus geschliffen.
+        caption: Zum Abschluss schleife ich den Korpus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-05-26 16.26.19.jpg
-        caption: Ein Positionstest der Knöpfe.
+        caption: Mit dieser Anordnung prüfe ich die Position der Reglerknöpfe.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-06-15 17.35.27.jpg
-        caption: Damit ist der Korpus fast fertig.
+        caption: Damit ist der Korpus weitgehend fertiggestellt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-08-09 17.25.02.jpg
-        caption: Es fehlt noch das Loch für die Klinkenbuchse. Leider ist der Bohrer hier verlaufen.
+        caption: Es fehlt noch die Bohrung für die Klinkenbuchse. Dabei ist der Bohrer leider verlaufen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-08-10 20.14.48.jpg
-        caption: Um diesen Fehler zu kaschieren, fertige ich ein rundes Füllstück.
+        caption: Um den Fehler zu korrigieren, fertige ich ein rundes Füllstück an.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-08-11 13.27.47.jpg
-        caption: Dieser "Stöpsel" kommt in das Loch, nachdem es gleichmäßig erweitert ist.
+        caption: Nachdem ich die Bohrung gleichmäßig erweitert habe, setze ich diesen „Stöpsel“ ein.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-08-12 18.57.06.jpg
-        caption: So passt es besser.
+        caption: So fügt sich das Füllstück deutlich besser ein.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-08-30 18.21.54.jpg
-        caption: Eine Idee war, die Zwischenteile mit einem Kontrastfurnier zu verzieren. Das habe ich jedoch wieder verworfen, um die Gesamtoptik nicht zu verwässern.
+        caption: Zunächst wollte ich die Zwischenteile mit einem Kontrastfurnier versehen. Diese Idee habe ich jedoch verworfen, damit die Gesamtoptik nicht zu unruhig wird.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-09-08 19.32.34.jpg
-        caption: Nach dem Feinschliff folgt ein dünner Lackauftrag mit Lappen.
+        caption: Nach dem Feinschliff trage ich den Lack dünn mit einem Lappen auf.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-09-11 21.13.45.jpg
-        caption: Mit eiber Stricliste stelle ich sicher das ich alle Stellen gleich oft behandele.
+        caption: Mithilfe einer Strichliste stelle ich sicher, dass ich alle Bereiche gleich oft behandle.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/2019-09-12 19.57.53.jpg
-        caption: Die Korpusteile sind damit fertig.
+        caption: Damit sind die Korpusteile fertiggestellt.
         alt: ''
   - title: Griffbrett
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KGB01.jpg
-        caption: Ausgangsmaterial ist schwarz gefärbter Bambus. Die berechnete Bundierung wird aufgeklebt.
+        caption: Als Ausgangsmaterial verwende ich schwarz gefärbten Bambus. Den berechneten Bundverlauf klebe ich als Schablone auf.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB02.jpg
-        caption: Mit einer Sägeführung werden die Bundschlitze eingesägt.
+        caption: Mithilfe einer Sägeführung bringe ich die Bundschlitze ein.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB03.jpg
-        caption: Die Sägeführung besteht aus einer Grundplatte, einem Alu-Profil, ein paar Magneten und einer Flügelmutter-Verschraubung.
+        caption: Die Sägeführung besteht aus einer Grundplatte, einem Aluminiumprofil, mehreren Magneten und einer Verschraubung mit Flügelmutter.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB04.jpg
-        caption: Mit dem Radius-Schleifklotz wird die Griffbrett-Wölbung eingeschliffen.
+        caption: Mit einem Radius-Schleifklotz arbeite ich die Wölbung des Griffbretts heraus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB05.jpg
-        caption: Alu-Drahtsücke dienen als Bundmarkierungen.
+        caption: Als Bundmarkierungen dienen kurze Stücke aus Aluminiumdraht.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB06.jpg
-        caption: Seitlich wird noch ein Streifen angeleimt, um die seitlichen Bundschlitze abzudecken.
+        caption: Seitlich leime ich einen schmalen Streifen an, der die Enden der Bundschlitze abdeckt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB07.jpg
-        caption: Der Bunddraht wird abgelängt.
+        caption: Anschließend länge ich den Bunddraht auf die benötigte Länge ab.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB08.jpg
-        caption: Das Griffbrett wird mit dem Hals verleimt.
+        caption: Nun verleime ich das Griffbrett mit dem Hals.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB09.jpg
-        caption: Die Bünde müssen an den Enden ausgeklinkt werden. Das erledige ich mit einer Feile auf einem Hilfsklötzchen.
+        caption: Die Bundstäbe müssen an den Enden ausgeklinkt werden. Dazu verwende ich eine Feile und ein kleines Hilfsklötzchen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB10.jpg
-        caption: Das Einhämmern der Bünde muss sofort sitzen. Wenn der Bunddraht zurück federt, kann es Aussplitterungen geben, wie hier im Bild.
+        caption: Beim Einsetzen der Bünde muss jeder Schlag sitzen. Federt der Bunddraht zurück, kann das Griffbrett ausbrechen – wie hier zu sehen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB11.jpg
-        caption: Als Beilage zum Einhämmern dient ein Hartholz-Klötzchen mit Griffbrett-Radius.
+        caption: Als Zulage beim Einhämmern verwende ich ein Hartholzklötzchen, dessen Unterseite an den Griffbrettradius angepasst ist.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB12.jpg
-        caption: Wenn alle Bünde eingehämmert sind, prüfe ich mit einem Papierschnipsel, ob es noch Lücken zwischen Bund und Griffbrett gibt.
+        caption: Nachdem alle Bünde eingesetzt sind, prüfe ich mit einem schmalen Papierstreifen, ob zwischen Bund und Griffbrett noch Spalten vorhanden sind.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB13.jpg
-        caption: Dann werden die Bundenden sauber abgeschrägt und etwas verrundet.
+        caption: Anschließend schräge ich die Bundenden sauber ab und verrunde sie leicht.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGB14.jpg
-        caption: Danach erfolgt das endgültige Abrichten der Bünde.
+        caption: Zum Schluss richte ich die Bünde ab.
         alt: ''
   - title: Hals
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KN01.jpg
-        caption: Der Vogelaugenahorn-Kantel für den Hals wird aufgesägt und bekommt einen Mittelstreifen, um Verziehen vorzubeugen. Die Mittelnaht muss plan geschliffen werden.
+        caption: Den Vogelaugenahorn-Kantel für den Hals säge ich auf und ergänze einen Mittelstreifen, der einem späteren Verziehen entgegenwirken soll. Anschließend schleife ich die Mittelnaht plan.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN02.jpg
-        caption: Aus diesen Streifen wird das mittlere Halsstück zusammengesetzt.
+        caption: Aus diesen Streifen setze ich den mittleren Teil des Halses zusammen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN03.jpg
-        caption: Verleimt und Halsstab eingesetzt. Fertig zum Griffbrett aufleimen.
+        caption: Die Teile sind verleimt und der Halsstab ist eingesetzt. Der Hals ist nun bereit für das Griffbrett.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN04.jpg
-        caption: Dann wird die Halsform ausgesägt und geglättet.
+        caption: Anschließend säge ich die Halskontur aus und glätte die Kanten.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN05.jpg
-        caption: ein erster Entwurf war ein offenes Kopfplattendesign. Letztendlich habe ich mich später für die klassische Variante entscheiden
+        caption: Zunächst plane ich eine offene Kopfplatte. Im weiteren Verlauf entscheide ich mich jedoch für die klassische geschlossene Variante.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN06.jpg
-        caption: Mit dem Frässchlitten kann ich die Ebene der schrägen Kopfplatte ohne viel Rechnen und Messen ausarbeiten.
+        caption: Mit dem Frässchlitten arbeite ich die schräge Ebene der Kopfplatte präzise aus, ohne viel rechnen und messen zu müssen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN07.jpg
-        caption: Der erste Fräsdurchgang zeigt, das die Winkel stimmen.
+        caption: Der erste Fräsdurchgang zeigt, dass die Winkel stimmen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN08.jpg
-        caption: Dann bekommt die Kopfplatte die Sollstärke.
+        caption: Anschließend bringe ich die Kopfplatte auf ihre endgültige Stärke.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN09.jpg
-        caption: Am anderen Ende werden die Gewindemuffen für die Halsverschraubung eingesetzt.
+        caption: Am Halsfuß setze ich die Gewindemuffen für die Verschraubung ein.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN10.jpg
-        caption: Dann bekommt der Hals die Sollstärke.
+        caption: Nun bringe ich auch den Hals auf die gewünschte Stärke.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN11.jpg
-        caption: Mit der Facettenmethode wird das Halsprofil ausgearbeitet. Hierbei werden erst schräge Ebene ausgearbeitet, bevor endgültig verrundet wird.
+        caption: Das Halsprofil arbeite ich nach der Facettenmethode aus. Zunächst forme ich mehrere schräge Ebenen, die ich anschließend zu einem runden Profil verbinde.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN12.jpg
-        caption: Die Kopfplatte bekommt noch zwei Furnierlagen zur Dekoration.
+        caption: Zur Gestaltung erhält die Kopfplatte zwei zusätzliche Furnierlagen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN14.jpg
-        caption: Ebenso auf der Vorderseite
+        caption: Die Vorderseite erhält ebenfalls diese Furnierlagen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN15.jpg
-        caption: Das Plättchen für die Halsstabschraube wird mit Magneten gehalten.
+        caption: Das Abdeckplättchen für die Halsstabschraube wird später von Magneten gehalten.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN16.jpg
-        caption: Den verdeckten Teil signiere ich, bevor die dünne Lackschchten aufgetragen werden.
+        caption: Den später verdeckten Bereich signiere ich, bevor ich die dünnen Lackschichten auftrage.
         alt: ''
   - title: Pickup
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KPU01.jpg
-        caption: Als Pickup nutze ich wegen der Breite einen günstigen Pickup für 10 Saiten.  In die Löcher der äußeren Magnete sollen die Verstellschrauben.
+        caption: Wegen der großen Breite verwende ich einen preiswerten Tonabnehmer für zehn Saiten. Die äußeren Bohrungen sollen später die Einstellschrauben aufnehmen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU02.jpg
-        caption: Da die Balkenmagnete auf der Unterseite im Weg sind tausche ich die Polstücke gegen Neodym-Magnete. Mit einer Magnetfeldstärke-App mess ich vorsichtshalber, ob si nicht zu stark sind. Das Magnetfeld unterscheidet sich aber kaum zwischen ursprünglichem und modifiziertem Pickup.
+        caption: Da die Balkenmagnete auf der Unterseite im Weg sind, ersetze ich die Polstücke durch Neodym-Magnete. Mit einer App zur Messung der Magnetfeldstärke prüfe ich vorsichtshalber, ob die Magnete zu stark sind. Das Magnetfeld unterscheidet sich jedoch kaum von dem des ursprünglichen Tonabnehmers.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU03.jpg
-        caption: In den Korpus werden kleine Gewindemuffen für die Höhenverstellung montiert.
+        caption: Für die Höhenverstellung setze ich kleine Gewindemuffen in den Korpus ein.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU04.jpg
-        caption: Probemontage erfolgreich
+        caption: Die erste Probemontage passt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU05.jpg
-        caption: Jetzt werden die Abdeckungen aus dem dunklem Bambusmaterial gebaut.
+        caption: Die Abdeckungen fertige ich ebenfalls aus dem dunklen Bambusmaterial.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU06.jpg
-        caption: Die "Pickup-Kappen" erstecken sich über die gesamte Korpusbreite.
+        caption: Die Pickup-Abdeckungen erstrecken sich über die gesamte Korpusbreite.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU07.jpg
-        caption: Die Kappen werden ebenfalls durch Magnete gehalten.
+        caption: Auch die Abdeckungen werden mit Magneten befestigt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU09.jpg
-        caption: Die Aussparungen für die Poti-Knöpfe werden noch hergestellt.
+        caption: Zum Schluss arbeite ich noch die Aussparungen für die Potiknöpfe aus.
         alt: ''
   - title: Brücke/Saitenhalter
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KB01.jpg
-        caption: die Brücke soll aus Einzelbrücken bestehen, die in einer optischen Griffbrettverlängerung sitzen.
+        caption: Die Brücke soll aus einzelnen Stegen bestehen, die in einer optischen Verlängerung des Griffbretts sitzen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB02.jpg
-        caption: Für eine saubere Optik muss die Höhe der drei Elemente stimmen.
+        caption: Für ein stimmiges Gesamtbild müssen die drei Elemente exakt aufeinander abgestimmt sein.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB03.jpg
-        caption: Ein erster Versuch, die Brücken direkt im Holz zu befestigen, war nicht vielversprechend.
+        caption: Ein erster Versuch, die Einzelstege direkt im Holz zu befestigen, überzeugt mich nicht.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB04.jpg
-        caption: Für einen anderen Ansatz leime ich Stücke des schwarzen Bambus in Breite der Saitenhalter zusammen.
+        caption: Für eine alternative Lösung verleime ich Stücke des schwarzen Bambus zu einer Platte in der Breite der Saitenhalter.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB05.jpg
-        caption: Mit leicht keilförmigen Zwischenlagen entsteht daraus die Brückenplatte.
+        caption: Durch leicht keilförmige Zwischenlagen entsteht daraus die Brückenplatte.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB07.jpg
-        caption: Die Einzelteile werden verleimt
+        caption: Die Einzelteile verleime ich miteinander.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB08.jpg
-        caption: Und dann geschliffen
+        caption: Anschließend schleife ich die Platte in Form.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB09.jpg
-        caption: Das entspricht der geplanten Optik.
+        caption: So entspricht die Brückenplatte der geplanten Optik.
         alt: ''
   - title: Griffbrettverlängerung
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KGV01.jpg
-        caption: Zwischen den beiden Pickups soll ein weiteres Teil das Griffbrett optisch verlängern.
+        caption: Zwischen den beiden Pickups soll ein weiteres Bauteil das Griffbrett optisch verlängern.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV02.jpg
-        caption: In dieses Stück möchte ich die Schriftzeichen für "Kaizen" einlegen. Die Zeichen säge ich mit der Laubsäge aus Aluminium aus.
+        caption: In dieses Bauteil möchte ich die Schriftzeichen für „Kaizen“ einlegen. Dafür säge ich die Zeichen mit der Laubsäge aus Aluminium aus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV03.jpg
-        caption: Testweise lose aufgelegt.
+        caption: Hier liegen die Schriftzeichen zunächst lose zur Probe.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV04.jpg
-        caption: Da dies meine erste Einlegearbeit ist, übe ich an einem Teststück. Das Zeichen wird aufgelgt und die Kontur mit dem Skalpell nachgezeichnet.
+        caption: Da dies meine erste Einlegearbeit ist, übe ich zunächst an einem Teststück. Dazu lege ich das Zeichen auf und zeichne seine Kontur mit dem Skalpell nach.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV05.jpg
-        caption: Dann wird freihand gefräst.
+        caption: Anschließend fräse ich die Kontur freihändig aus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV06.jpg
-        caption: Die Schriftzeichen werden mit zweiseitigem Kleband fixiert und die Kontur abgefahren. Dann werden die Teile wieder entfernt.
+        caption: Die Schriftzeichen fixiere ich mit doppelseitigem Klebeband und fahre ihre Konturen mit dem Fräser nach. Danach entferne ich die Vorlagen wieder.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV07.jpg
-        caption: Dann wird gefräst ...
+        caption: Nun fräse ich die Vertiefungen für die Einlagen aus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV08.jpg
-        caption: .. und solange nachgearbeitet, bis die Zeichen in die Fräsungen passen.
+        caption: Anschließend arbeite ich die Fräsungen so lange nach, bis die Zeichen genau hineinpassen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV09.jpg
-        caption: Die Zeichen werden mit einem Gemisch aus Epoxy-Kleber und schwarzem Schleifstaub eingeklebt. Diese Einfärbung macht die kleinen Spalte unauffälliger.
+        caption: Die Zeichen klebe ich mit einer Mischung aus Epoxidharz und schwarzem Schleifstaub ein. Die dunkle Mischung lässt kleine Spalten optisch weniger auffallen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV10.jpg
-        caption: So sieht die erste Einlegearbeit bei mir aus.
+        caption: So sieht das Ergebnis meiner ersten Einlegearbeit aus.
         alt: ''
   - title: Knöpfe
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KK01.jpg
-        caption: Die Knöpfe fertige ich ebenfalls aus dem schwarzen Bambus-Material.
+        caption: Auch die Reglerknöpfe fertige ich aus dem schwarzen Bambusmaterial.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK02.jpg
-        caption: Zuerst wird ie Vertiefung gebohrt, welche später die Befestigungsmutter verdeckt. Dann bohre ich M6 Gewindeloch und säge die Form grob aus.
+        caption: Zunächst bohre ich eine Vertiefung, die später die Befestigungsmutter verdeckt. Anschließend bringe ich das M6-Gewinde ein und säge die Grundform aus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK03.jpg
-        caption: mit einem Gewindestift spanne ich die Knöpfe in die Ständerbohrmaschine und raspele sie rund.
+        caption: Mit einem Gewindestift spanne ich die Knöpfe in die Ständerbohrmaschine ein und arbeite sie mit einer Raspel rund.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK04.jpg
-        caption: Die grobe Form ist bereits erkennbar.
+        caption: Die Grundform der Knöpfe ist bereits zu erkennen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK05.jpg
-        caption: Die Markierungspunkte bestehen aus dem gleichen Alu-Draht wie die Griffbrettmarkierungen.
+        caption: Die Markierungspunkte bestehen aus demselben Aluminiumdraht wie die Griffbrettmarkierungen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK06.jpg
-        caption: Die kleine Bohrhilfe im Hintergrund stellt sicher, dass die Markierungen den gleichen Abstand zum Rand haben.
+        caption: Die kleine Bohrhilfe im Hintergrund sorgt dafür, dass alle Markierungen den gleichen Abstand zum Rand erhalten.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK07.jpg
-        caption: Dann werden die Knöpfe mit immer feinerem Schleifmaterial auf Hochglanz gebracht
+        caption: Mit immer feinerem Schleifmaterial bringe ich die Knöpfe anschließend auf Hochglanz.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK08.jpg
-        caption: Die Außenseiten sind fertig
+        caption: Die Außenseiten sind fertig ausgearbeitet.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK09.jpg
-        caption: Das Innenloch muss noch auf 6mm aufgebohrt werden. Um die Knöpfe sicher zu halten, gibt es eine kleine Einspannhilfe.
+        caption: Die Innenbohrung muss noch auf 6 mm erweitert werden. Eine kleine Einspannhilfe hält die Knöpfe dabei sicher fest.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KK10.jpg
-        caption: Erste Anprobe.
+        caption: Die erste Anprobe zeigt, ob die Knöpfe passen.
         alt: ''
   - title: Endmontage
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KAA01.jpg
-        caption: Die reinen Holzteile sind schnell montiert.
+        caption: Die Holzteile lassen sich nun schnell montieren.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA02.jpg
-        caption: Für die Saitenhalter habe ich kleine Erdungsdrähte verlegt. Damit diese Kontakt mit den Saitenhaltern bekommen, musste ich diese etwas anschleifen.
+        caption: Für die Saitenerdung verlege ich kleine Drähte zu den Saitenhaltern. Damit sie zuverlässig Kontakt bekommen, schleife ich die entsprechenden Stellen leicht an.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA03.jpg
-        caption: Dann wird die Elektronik verlötet.
+        caption: Anschließend verlöte ich die Elektronik.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA04.jpg
-        caption: Ein Deckel bekommt das Typenschild.
+        caption: In einen der Deckel integriere ich das Typenschild.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA04a.jpg
-        caption: Die Pickups werden durch Moosgummipolster hochgedrückt.
+        caption: Moosgummipolster drücken die Tonabnehmer von unten in die gewünschte Position.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA05.jpg
-        caption: Montage der Mechaniken
+        caption: Nun montiere ich die Stimmmechaniken.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA06.jpg
-        caption: Die erste Besaitung
+        caption: Der Bass wird zum ersten Mal besaitet.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA07.jpg
-        caption: Ein Sattel muss noch angefertigt werden.
+        caption: Jetzt fehlt noch der Sattel, den ich passend zum Instrument anfertige.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA08.jpg
-        caption: Mit dem passenden Rohling ist das schnell erledigt.
+        caption: Mit einem passenden Rohling ist der Sattel schnell hergestellt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA09.jpg
-        caption: Auch Gurtpinne dürfen nicht fehlen.
+        caption: Zum Schluss montiere ich noch die Gurtpins.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KAA10.jpg
-        caption: In einem Amateur-Gitarrenbauwettbewerb konnte sich der Bass gegen ca. 20 Mitbewerber durchsetzen.
+        caption: Bei einem Amateur-Gitarrenbauwettbewerb setzt sich der Bass gegen rund 20 Mitbewerber durch.
         alt: ''
 ---
