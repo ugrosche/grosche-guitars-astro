@@ -244,96 +244,90 @@ build_steps:
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KPU01.jpg
-        caption: ''
+        caption: Als Pickup nutze ich wegen der Breite einen günstigen Pickup für 10 Saiten.  In die Löcher der äußeren Magnete sollen die Verstellschrauben.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU02.jpg
-        caption: ''
+        caption: Da die Balkenmagnete auf der Unterseite im Weg sind tausche ich die Polstücke gegen Neodym-Magnete. Mit einer Magnetfeldstärke-App mess ich vorsichtshalber, ob si nicht zu stark sind. Das Magnetfeld unterscheidet sich aber kaum zwischen ursprünglichem und modifiziertem Pickup.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU03.jpg
-        caption: ''
+        caption: In den Korpus werden kleine Gewindemuffen für die Höhenverstellung montiert.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU04.jpg
-        caption: ''
+        caption: Probemontage erfolgreich
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU05.jpg
-        caption: ''
+        caption: Jetzt werden die Abdeckungen aus dem dunklem Bambusmaterial gebaut.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU06.jpg
-        caption: ''
+        caption: Die "Pickup-Kappen" erstecken sich über die gesamte Korpusbreite.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU07.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kaizen-bass/KPU08.jpg
-        caption: ''
+        caption: Die Kappen werden ebenfalls durch Magnete gehalten.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KPU09.jpg
-        caption: ''
+        caption: Die Aussparungen für die Poti-Knöpfe werden noch hergestellt.
         alt: ''
   - title: Brücke/Saitenhalter
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KB01.jpg
-        caption: ''
+        caption: die Brücke soll aus Einzelbrücken bestehen, die in einer optischen Griffbrettverlängerung sitzen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB02.jpg
-        caption: ''
+        caption: Für eine saubere Optik muss die Höhe der drei Elemente stimmen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB03.jpg
-        caption: ''
+        caption: Ein erster Versuch, die Brücken direkt im Holz zu befestigen, war nicht vielversprechend.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB04.jpg
-        caption: ''
+        caption: Für einen anderen Ansatz leime ich Stücke des schwarzen Bambus in Breite der Saitenhalter zusammen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB05.jpg
-        caption: ''
-        alt: ''
-      - src: /src/assets/images/guitars/kaizen-bass/KB06.jpg
-        caption: ''
+        caption: Mit leicht keilförmigen Zwischenlagen entsteht daraus die Brückenplatte.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB07.jpg
-        caption: ''
+        caption: Die Einzelteile werden verleimt
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB08.jpg
-        caption: ''
+        caption: Und dann geschliffen
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KB09.jpg
-        caption: ''
+        caption: Das entspricht der geplanten Optik.
         alt: ''
   - title: Griffbrettverlängerung
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KGV01.jpg
-        caption: ''
+        caption: Zwischen den beiden Pickups soll ein weiteres Teil das Griffbrett optisch verlängern.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV02.jpg
-        caption: ''
+        caption: In dieses Stück möchte ich die Schriftzeichen für "Kaizen" einlegen. Die Zeichen säge ich mit der Laubsäge aus Aluminium aus.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV03.jpg
-        caption: ''
+        caption: Testweise lose aufgelegt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV04.jpg
-        caption: ''
+        caption: Da dies meine erste Einlegearbeit ist, übe ich an einem Teststück. Das Zeichen wird aufgelgt und die Kontur mit dem Skalpell nachgezeichnet.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV05.jpg
-        caption: ''
+        caption: Dann wird freihand gefräst.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV06.jpg
-        caption: ''
+        caption: Die Schriftzeichen werden mit zweiseitigem Kleband fixiert und die Kontur abgefahren. Dann werden die Teile wieder entfernt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV07.jpg
-        caption: ''
+        caption: Dann wird gefräst ...
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV08.jpg
-        caption: ''
+        caption: .. und solange nachgearbeitet, bis die Zeichen in die Fräsungen passen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV09.jpg
-        caption: ''
+        caption: Die Zeichen werden mit einem Gemisch aus Epoxy-Kleber und schwarzem Schleifstaub eingeklebt. Diese Einfärbung macht die kleinen Spalte unauffälliger.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KGV10.jpg
-        caption: ''
+        caption: So sieht die erste Einlegearbeit bei mir aus.
         alt: ''
   - title: Knöpfe
     description: ''
