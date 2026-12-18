@@ -195,49 +195,49 @@ build_steps:
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KN01.jpg
-        caption: ''
+        caption: Der Vogelaugenahorn-Kantel für den Hals wird aufgesägt und bekommt einen Mittelstreifen, um Verziehen vorzubeugen. Die Mittelnaht muss plan geschliffen werden.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN02.jpg
-        caption: ''
+        caption: Aus diesen Streifen wird das mittlere Halsstück zusammengesetzt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN03.jpg
-        caption: ''
+        caption: Verleimt und Halsstab eingesetzt. Fertig zum Griffbrett aufleimen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN04.jpg
-        caption: ''
+        caption: Dann wird die Halsform ausgesägt und geglättet.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN05.jpg
-        caption: ''
+        caption: ein erster Entwurf war ein offenes Kopfplattendesign. Letztendlich habe ich mich später für die klassische Variante entscheiden
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN06.jpg
-        caption: ''
+        caption: Mit dem Frässchlitten kann ich die Ebene der schrägen Kopfplatte ohne viel Rechnen und Messen ausarbeiten.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN07.jpg
-        caption: ''
+        caption: Der erste Fräsdurchgang zeigt, das die Winkel stimmen.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN08.jpg
-        caption: ''
+        caption: Dann bekommt die Kopfplatte die Sollstärke.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN09.jpg
-        caption: ''
+        caption: Am anderen Ende werden die Gewindemuffen für die Halsverschraubung eingesetzt.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN10.jpg
-        caption: ''
+        caption: Dann bekommt der Hals die Sollstärke.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN11.jpg
-        caption: ''
+        caption: Mit der Facettenmethode wird das Halsprofil ausgearbeitet. Hierbei werden erst schräge Ebene ausgearbeitet, bevor endgültig verrundet wird.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN12.jpg
-        caption: ''
+        caption: Die Kopfplatte bekommt noch zwei Furnierlagen zur Dekoration.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN14.jpg
-        caption: ''
+        caption: Ebenso auf der Vorderseite
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN15.jpg
-        caption: ''
+        caption: Das Plättchen für die Halsstabschraube wird mit Magneten gehalten.
         alt: ''
       - src: /src/assets/images/guitars/kaizen-bass/KN16.jpg
-        caption: ''
+        caption: Den verdeckten Teil signiere ich, bevor die dünne Lackschchten aufgetragen werden.
         alt: ''
   - title: Pickup
     description: ''
