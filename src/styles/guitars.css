@@ -1,3 +1,40 @@
+/* Navigation zwischen den Bauabschnitten */
+.build-step-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+  margin-top: 1.6rem;
+  padding-top: .9rem;
+  border-top: 1px solid var(--color-border);
+  font-size: .84rem;
+}
+.build-step-navigation a {
+  color: var(--color-muted);
+  text-decoration: none;
+  transition: color .2s ease;
+}
+.build-step-navigation a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.build-step-navigation .step-nav-next {
+  margin-left: auto;
+  color: var(--color-accent);
+}
+@media (max-width: 480px) {
+  .build-step-navigation {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: .55rem;
+  }
+  .build-step-navigation .step-nav-next {
+    margin-left: 0;
+  }
+}
+
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap');
 
 :root {
