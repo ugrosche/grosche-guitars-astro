@@ -233,7 +233,7 @@ style="display: block; width: 100%; height: auto; max-height: 76vh; object-fit: 
 
       {view === 'build' && renderedBuildSteps.length > 0 && (
         <>
-          <nav class="build-toc" aria-label="Inhaltsverzeichnis des Bauberichts">
+          <nav class="build-toc" id="build-toc" aria-label="Inhaltsverzeichnis des Bauberichts">
             <p class="eyebrow">Entstehung</p>
             <h2>Arbeitsschritte und Entscheidungen</h2>
             <ol>
@@ -278,6 +278,14 @@ style="display: block; width: 100%; height: auto; max-height: 76vh; object-fit: 
                       </div>
                     </div>
                   )}
+                  <nav class="build-step-navigation" aria-label={`Navigation nach ${step.title}`}>
+                    <a class="step-nav-back" href="#build-toc">↑ Zur Abschnittsübersicht</a>
+                    {stepIndex < renderedBuildSteps.length - 1 && (
+                      <a class="step-nav-next" href={`#bauabschnitt-${stepIndex + 2}`}>
+                        Weiter: {renderedBuildSteps[stepIndex + 1].title} <span aria-hidden="true">→</span>
+                      </a>
+                    )}
+                  </nav>
                 </article>
               );
             })}
