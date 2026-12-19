@@ -97,6 +97,8 @@ collections:
           - label: Bild
             name: src
             widget: image
+            media_folder: "/src/assets/images/guitars/testgitarre"
+            public_folder: "/src/assets/images/guitars/testgitarre"
 
           - label: Bildunterschrift
             name: caption
