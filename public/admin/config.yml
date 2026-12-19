@@ -19,8 +19,8 @@ collections:
     create: true
     slug: "{{slug}}"
 
-    media_folder: "/src/assets/images/guitars/{{filename}}"
-    public_folder: "/src/assets/images/guitars/{{filename}}"
+    media_folder: "/src/assets/images/guitars"
+    public_folder: "/src/assets/images/guitars"
 
     fields:
 
