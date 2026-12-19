@@ -1150,8 +1150,6 @@ main:not(.home) > h1 { font-family:Georgia,'Times New Roman',serif; font-size:cl
 .build-images-shell { grid-column: 2; grid-row: 1; align-self: start; min-width: 0; margin-top: 0; }
 .build-images-editorial { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; align-items: start; }
 .build-images-editorial .build-image { min-width: 0; }
-.build-images-editorial .build-image:first-child { grid-column: 1 / -1; }
-.build-images-editorial .build-image:first-child img { max-height: 560px; width: 100%; object-fit: contain; object-position: center; background: #e8e1d7; }
 .build-images-editorial .build-image img { width: 100%; height: auto; border-radius: 2px; }
 .build-images-editorial .build-image figcaption { font-size: .82rem; line-height: 1.55; }
 .build-images-editorial .lightbox-trigger { background: transparent; }
@@ -1166,7 +1164,7 @@ main:not(.home) > h1 { font-family:Georgia,'Times New Roman',serif; font-size:cl
 }
 @media (max-width: 480px) {
  .finished-gallery, .build-images-editorial { grid-template-columns: 1fr; }
- .finished-image:first-child, .build-images-editorial .build-image:first-child { grid-column: 1; }
+ .finished-image:first-child { grid-column: 1; }
  .build-toc ol { grid-template-columns: 1fr; }
 }
 
