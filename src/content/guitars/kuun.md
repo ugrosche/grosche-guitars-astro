@@ -2,7 +2,7 @@
 title: Graveyard Oak
 order: 5
 year: 2025
-description: Handliche Wohnzimmer-Gitarre aus Hölzern mit Vorgeschichte
+description: Die Graveyard Oak ist eine Gitarre mit einer ganz besonderen Geschichte. Für den Bau verwende ich wiederaufbereitetes Eichenholz ehemaliger Grabkreuze meiner Schwiegereltern. In Verbindung mit einem Griffbrett und Steg aus Bambus entsteht ein Instrument, das ungewöhnliche Materialien, eigene Konstruktionsideen und traditionelle Gitarrenbaukunst miteinander verbindet.
 hero:
   src: /src/assets/images/guitars/kuun/Kuun.jpg
   alt: ''
