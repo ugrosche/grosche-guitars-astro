@@ -2,7 +2,7 @@
 title: Kaizen Bass
 order: 2
 year: 2019
-description: Der Kaizen Bass verbindet eine eigenständige, von der sogenannten Tao-Gitarre inspirierte Formensprache mit einem ungewöhnlichen Fächerbund-Konzept. Die japanischen Schriftzeichen für Kaizen – „Veränderung zum Besseren“ – greifen einen Gedanken auf, der auch meinen Gitarrenbau prägt: Bestehende Lösungen hinterfragen, neue Wege ausprobieren und aus jedem Projekt lernen.
+description: "Der Kaizen Bass verbindet eine eigenständige, von der sogenannten Tao-Gitarre inspirierte Formensprache mit einem ungewöhnlichen Fächerbund-Konzept. Die japanischen Schriftzeichen für Kaizen – Veränderung zum Besseren – greifen einen Gedanken auf, der auch meinen Gitarrenbau prägt: Bestehende Lösungen hinterfragen, neue Wege ausprobieren und aus jedem Projekt lernen."
 hero:
   src: /src/assets/images/guitars/kaizen-bass/Kaizen2.jpg
   alt: ''
