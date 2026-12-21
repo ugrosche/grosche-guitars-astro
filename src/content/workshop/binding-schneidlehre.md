@@ -31,7 +31,7 @@ build_steps:
         caption: Vor dem Fräsen ritze ich die Kanten der Binding-Kanäle mit der Schneidlehre vor. Das reduziert die Gefahr, dass die Holzfasern beim anschließenden Fräsen ausreißen oder aussplittern.
         alt: ''
       - src: /src/assets/images/workshop/binding-schneidlehre/BC08.jpg
-        caption: Auch zum Anzeichnen lässt sich die Schneidlehre verwenden: Hier übertrage ich die Kontur eines Schalllochs mit gleichmäßigem Abstand zur Korpuskante.
+        caption: "Auch zum Anzeichnen lässt sich die Schneidlehre verwenden: Hier übertrage ich die Kontur eines Schalllochs mit gleichmäßigem Abstand zur Korpuskante."
         alt: ''
 ---
  
