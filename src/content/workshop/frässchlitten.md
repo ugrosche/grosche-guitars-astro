@@ -1,38 +1,38 @@
 ---
 title: Frässchlitten
 order: null
-description: Diese Hilfsvorrichtung dient dazu, sägeraue Holzkantel plan zu fräsen.
+description: Ein einfacher Eigenbau, mit dem ich sägerauhe Holzkanteln auf der Werkbank plan fräsen kann.
 hero:
   src: /src/assets/images/workshop/frässchlitten/2019-02-05 19.16.35.jpg
   alt: ''
   description: ''
 build_steps:
   - title: Konstruktion
-    description: Aus Resten wurde dieser Frässchlitten gebaut. Er beseht aus zwei Alu-Winkelprofilen, auf denen die Oberfräse aufliegt. Der restliche Schlitten ist aus Hartholz-Resten und ausgedienten Kugellagern aufgebaut.
+    description: Den Frässchlitten baue ich aus vorhandenen Resten. Zwei Aluminium-Winkelprofile dienen als Auflage für die Oberfräse. Der übrige Aufbau besteht aus Hartholzresten und ausgedienten Kugellagern.
     display: gallery
     images:
       - src: /src/assets/images/workshop/frässchlitten/2019-02-05 19.17.10.jpg
-        caption: Der Schlitten läuft auf Kugellagern auf der Werkbank. Die Kugellager stammen aus alten Inline-Skatern.
+        caption: Der Schlitten läuft auf Kugellagern über die Werkbank. Die Lager stammen aus alten Inline-Skatern.
         alt: ''
       - src: /src/assets/images/workshop/frässchlitten/2019-02-05 19.17.16.jpg
-        caption: Die vordere Führung sorgt dafür, dass der Schlitten gerade and der Werkbankkante entlang fährt.
+        caption: Eine vordere Führung sorgt dafür, dass der Schlitten gerade an der Werkbankkante entlangläuft.
         alt: ''
       - src: /src/assets/images/workshop/frässchlitten/2019-02-07 18.21.33.jpg
-        caption: Der Schlitten sollte möglichst nicht über die Späne fahren.
+        caption: Die Führung ist so angeordnet, dass der Schlitten möglichst nicht über die beim Fräsen entstehenden Späne fährt.
         alt: ''
   - title: Einsatz
-    description: ''
+    description: Da ich die Werkbank als Auflage nutze, lassen sich auch längere Holzkanteln bearbeiten. Bei jedem Fräsdurchgang versetze ich die Oberfräse um etwa eine Fräserbreite, bis die Oberfläche vollständig plan ist.
     display: gallery
     images:
       - src: /src/assets/images/workshop/frässchlitten/2019-02-07 18.24.40.jpg
-        caption: Ein Mahagoni Kantel vor der Bearbeitung ...
+        caption: Ein sägerauer Mahagoni-Kantel vor der Bearbeitung.
         alt: ''
       - src: /src/assets/images/workshop/frässchlitten/2019-02-07 18.24.47.jpg
-        caption: ... und danach
+        caption: Nach dem Planfräsen ist die Oberfläche eben.
         alt: ''
       - src: /src/assets/images/workshop/frässchlitten/2019-02-07 19.11.20.jpg
-        caption: Hier wurde ein Ahorn-Kantel plan gefräst. Erkennbar sind Abschnitte, die nicht erfasst wurden.
+        caption: Auch dieser Ahorn-Kantel ist plan gefräst. Die noch sägerauen Bereiche zeigen, wo der Fräser das Holz nicht vollständig erfasst hat.
         alt: ''
 ---
 
-Diese Hilfsvorrichtung dient dazu, sägeraue Holzkantel plan zu fräsen. Da die Werkbank als Unterlage dient, können fast beliebig lange Holzstücke bearbeitet werden. Durch Versetzen der Oberfräse wird das Holzstück bei jedem Durchgang eine Fräserbreite plan gefräst.
+Mit diesem selbstgebauten Frässchlitten kann ich sägerauhe Holzkanteln auf der Werkbank plan fräsen. Da die Werkbank als Auflage dient, bin ich nicht auf eine bestimmte Werkstücklänge beschränkt. Ich versetze die Oberfräse bei jedem Durchgang um etwa eine Fräserbreite, bis die Fläche vollständig bearbeitet ist.
