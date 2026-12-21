@@ -11,11 +11,11 @@ hero:
 detail_hero: null
 build_steps:
   - title: Materialauswahl
-    description: Für den Kaizen Bass kombiniere ich unterschiedliche Hölzer: Khaya-Mahagoni für den Korpus, Vogelaugenahorn für den Hals und schwarz gefärbten Bambus für das Griffbrett und weitere Anbauteile. So treffen eine markante Maserung und ein dunkler Kontrast aufeinander.
+    description: 'Für den Kaizen Bass kombiniere ich unterschiedliche Hölzer: Khaya-Mahagoni für den Korpus, Vogelaugenahorn für den Hals und schwarz gefärbten Bambus für das Griffbrett und weitere Anbauteile. So treffen eine markante Maserung und ein dunkler Kontrast aufeinander.'
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/Startbild.jpg
-        caption: Die Materialauswahl im Überblick: Khaya-Mahagoni für den Korpus, Vogelaugenahorn für den Hals sowie schwarz gefärbter Bambus für Griffbrett und weitere Anbauteile.
+        caption: 'Die Materialauswahl im Überblick: Khaya-Mahagoni für den Korpus, Vogelaugenahorn für den Hals sowie schwarz gefärbter Bambus für Griffbrett und weitere Anbauteile.'
         alt: ''
   - title: Prototyp
     description: Bevor ich mit dem eigentlichen Bau beginne, entwickle ich die ungewöhnliche Korpusform zunächst an einem Modell im halben Maßstab. So kann ich Kontur, Wölbungen und die markante Keilform beurteilen, bevor ich das Konzept auf das Instrument übertrage.
