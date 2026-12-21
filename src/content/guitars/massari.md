@@ -9,40 +9,40 @@ hero:
   description: ''
 specifications: []
 gallery:
-  - src: /src/assets/images/guitars/testgitarre/Massari.jpg
+  - src: /src/assets/images/guitars/massari/02.jpg
     caption: ''
     alt: ''
-  - src: /src/assets/images/guitars/testgitarre/03.jpg
+  - src: /src/assets/images/guitars/massari/03.jpg
     caption: ''
     alt: ''
-  - src: /src/assets/images/guitars/testgitarre/04.jpg
+  - src: /src/assets/images/guitars/massari/04.jpg
     caption: ''
     alt: ''
-  - src: /src/assets/images/guitars/testgitarre/05.jpg
+  - src: /src/assets/images/guitars/massari/05.jpg
     caption: ''
     alt: ''
-  - src: /src/assets/images/guitars/testgitarre/06.jpg
+  - src: /src/assets/images/guitars/massari/06.jpg
     caption: ''
     alt: ''
-  - src: /src/assets/images/guitars/testgitarre/07.jpg
+  - src: /src/assets/images/guitars/massari/07.jpg
     caption: ''
     alt: ''
-  - src: /src/assets/images/guitars/testgitarre/08.jpg
+  - src: /src/assets/images/guitars/massari/08.jpg
     caption: ''
     alt: ''
-  - src: /src/assets/images/guitars/testgitarre/09.jpg
+  - src: /src/assets/images/guitars/massari/09.jpg
     caption: ''
     alt: ''
-  - src: /src/assets/images/guitars/testgitarre/11.jpg
+  - src: /src/assets/images/guitars/massari/11.jpg
     caption: ''
     alt: ''
-  - src: /src/assets/images/guitars/testgitarre/12.jpg
+  - src: /src/assets/images/guitars/massari/12.jpg
     caption: ''
     alt: ''
-  - src: /src/assets/images/guitars/testgitarre/13.jpg
+  - src: /src/assets/images/guitars/massari/13.jpg
     caption: ''
     alt: ''
-  - src: /src/assets/images/guitars/testgitarre/14.jpg
+  - src: /src/assets/images/guitars/massari/14.jpg
     caption: ''
     alt: ''
 ---
