@@ -5,13 +5,20 @@ order: 2
 year: 2019
 description: ''
 hero:
-  src: /src/assets/images/guitars/kaizen-bass/Startbild.jpg
+  src: /src/assets/images/guitars/kaizen-bass/Kaizen.jpg
   alt: Das Material für den Bass und die Startnummer für einen Bauwettbewerb
   description: ''
 detail_hero: null
 build_steps:
+  - title: Material
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/kaizen-bass/Startbild.jpg
+        caption: Der Bass besteht aus einem Korpus aus Khaya-Mahagoni, als Hals gibt es Vogelaugen-Ahorn und das Griffbrett und weitere Anbau-Teile bestehen aus schwarz gefärbtem Bambus.
+        alt: ''
   - title: Prototyp
-    description: "Bevor ich mit dem eigentlichen Bau beginne, entwickle ich die ungewöhnliche Korpusform zunächst an einem Modell im halben Maßstab. So kann ich Kontur, Wölbungen und die markante Keilform beurteilen, bevor ich das Konzept auf das Instrument übertrage."
+    description: Bevor ich mit dem eigentlichen Bau beginne, entwickle ich die ungewöhnliche Korpusform zunächst an einem Modell im halben Maßstab. So kann ich Kontur, Wölbungen und die markante Keilform beurteilen, bevor ich das Konzept auf das Instrument übertrage.
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KPT01.jpg
@@ -27,7 +34,7 @@ build_steps:
         caption: Hier wird die keilförmige Korpusform deutlich.
         alt: ''
   - title: Korpus
-    description: "Der Korpus entsteht aus mehreren verleimten Holzteilen, die gemeinsam die charakteristische Keilform bilden. Ich arbeite die Ausfräsungen für Hals, Pickups und Elektronikfächer aus, fertige magnetisch gehaltene Abdeckungen und versehe die Fächer mit Kupferfolie. Nach dem Verleimen forme ich die Wölbung von Hand, passe den Halswinkel an und bearbeite die Oberfläche. Auch eine misslungene Bohrung für die Klinkenbuchse lässt sich mit einem passgenauen Füllstück korrigieren."
+    description: Der Korpus entsteht aus mehreren verleimten Holzteilen, die gemeinsam die charakteristische Keilform bilden. Ich arbeite die Ausfräsungen für Hals, Pickups und Elektronikfächer aus, fertige magnetisch gehaltene Abdeckungen und versehe die Fächer mit Kupferfolie. Nach dem Verleimen forme ich die Wölbung von Hand, passe den Halswinkel an und bearbeite die Oberfläche. Auch eine misslungene Bohrung für die Klinkenbuchse lässt sich mit einem passgenauen Füllstück korrigieren.
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/2019-02-05 19.16.35.jpg
@@ -145,7 +152,7 @@ build_steps:
         caption: Damit sind die Korpusteile fertiggestellt.
         alt: ''
   - title: Griffbrett
-    description: "Das Griffbrett fertige ich aus schwarz gefärbtem Bambus. Eine eigens gebaute Sägeführung hilft mir dabei, die Bundschlitze entsprechend dem Fächerbundverlauf präzise einzubringen. Aluminiumdraht dient als Bundmarkierung. Nach dem Anleimen an den Hals setze ich die Bünde ein, bearbeite ihre Enden und richte sie sorgfältig ab."
+    description: Das Griffbrett fertige ich aus schwarz gefärbtem Bambus. Eine eigens gebaute Sägeführung hilft mir dabei, die Bundschlitze entsprechend dem Fächerbundverlauf präzise einzubringen. Aluminiumdraht dient als Bundmarkierung. Nach dem Anleimen an den Hals setze ich die Bünde ein, bearbeite ihre Enden und richte sie sorgfältig ab.
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KGB01.jpg
@@ -191,7 +198,7 @@ build_steps:
         caption: Zum Schluss richte ich die Bünde ab.
         alt: ''
   - title: Hals
-    description: "Für den Hals verwende ich Vogelaugenahorn, den ich mehrteilig aufbaue und mit einem stabilisierenden Mittelstreifen versehe. Nach dem Einsetzen des Halsstabs arbeite ich Halskontur, Kopfplatte und Halsprofil aus. Furnierlagen setzen gestalterische Akzente; das Halsstabplättchen wird später magnetisch gehalten."
+    description: Für den Hals verwende ich Vogelaugenahorn, den ich mehrteilig aufbaue und mit einem stabilisierenden Mittelstreifen versehe. Nach dem Einsetzen des Halsstabs arbeite ich Halskontur, Kopfplatte und Halsprofil aus. Furnierlagen setzen gestalterische Akzente; das Halsstabplättchen wird später magnetisch gehalten.
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KN01.jpg
@@ -240,7 +247,7 @@ build_steps:
         caption: Den später verdeckten Bereich signiere ich, bevor ich die dünnen Lackschichten auftrage.
         alt: ''
   - title: Pickup
-    description: "Für die ungewöhnlich breite Konstruktion passe ich einen Tonabnehmer für zehn Saiten an. Die ursprünglichen Polstücke ersetze ich durch Neodym-Magnete und kontrolliere deren Magnetfeld. Gewindemuffen im Korpus ermöglichen die Höhenverstellung. Die über die gesamte Korpusbreite reichenden Abdeckungen fertige ich passend aus schwarzem Bambus und befestige sie ebenfalls magnetisch."
+    description: Für die ungewöhnlich breite Konstruktion passe ich einen Tonabnehmer für zehn Saiten an. Die ursprünglichen Polstücke ersetze ich durch Neodym-Magnete und kontrolliere deren Magnetfeld. Gewindemuffen im Korpus ermöglichen die Höhenverstellung. Die über die gesamte Korpusbreite reichenden Abdeckungen fertige ich passend aus schwarzem Bambus und befestige sie ebenfalls magnetisch.
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KPU01.jpg
@@ -268,7 +275,7 @@ build_steps:
         caption: Zum Schluss arbeite ich noch die Aussparungen für die Potiknöpfe aus.
         alt: ''
   - title: Brücke/Saitenhalter
-    description: "Die Brücke soll aus einzelnen Stegen bestehen, die optisch die Linien des Griffbretts aufnehmen. Nachdem mich die direkte Befestigung der Einzelstege im Holz nicht überzeugt, entwickle ich eine gemeinsame Brückenplatte. Dafür verleime ich Stücke aus schwarzem Bambus mit keilförmigen Zwischenlagen und schleife die Platte anschließend in ihre endgültige Form."
+    description: Die Brücke soll aus einzelnen Stegen bestehen, die optisch die Linien des Griffbretts aufnehmen. Nachdem mich die direkte Befestigung der Einzelstege im Holz nicht überzeugt, entwickle ich eine gemeinsame Brückenplatte. Dafür verleime ich Stücke aus schwarzem Bambus mit keilförmigen Zwischenlagen und schleife die Platte anschließend in ihre endgültige Form.
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KB01.jpg
@@ -296,7 +303,7 @@ build_steps:
         caption: So entspricht die Brückenplatte der geplanten Optik.
         alt: ''
   - title: Griffbrettverlängerung
-    description: "Zwischen den Pickups setze ich ein Bauteil ein, das das Griffbrett optisch verlängert. Als besonderes Detail sollen dort die Schriftzeichen für „Kaizen“ eingelegt werden. Ich säge sie aus Aluminium aus und übe die dafür nötige Fräsarbeit zunächst an einem Teststück. Anschließend fräse ich die Vertiefungen passend aus und setze die Zeichen mit eingefärbtem Epoxidharz ein."
+    description: Zwischen den Pickups setze ich ein Bauteil ein, das das Griffbrett optisch verlängert. Als besonderes Detail sollen dort die Schriftzeichen für „Kaizen“ eingelegt werden. Ich säge sie aus Aluminium aus und übe die dafür nötige Fräsarbeit zunächst an einem Teststück. Anschließend fräse ich die Vertiefungen passend aus und setze die Zeichen mit eingefärbtem Epoxidharz ein.
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KGV01.jpg
@@ -330,7 +337,7 @@ build_steps:
         caption: So sieht das Ergebnis meiner ersten Einlegearbeit aus.
         alt: ''
   - title: Knöpfe
-    description: "Auch die Reglerknöpfe entstehen aus schwarzem Bambus. Ich säge die Rohlinge zu, versehe sie mit einem Gewinde und forme sie in der Ständerbohrmaschine rund. Kleine Aluminiumstifte bilden die Markierungen. Durch schrittweise feinere Schleifgänge erhalten die Knöpfe schließlich ihre glänzende Oberfläche."
+    description: Auch die Reglerknöpfe entstehen aus schwarzem Bambus. Ich säge die Rohlinge zu, versehe sie mit einem Gewinde und forme sie in der Ständerbohrmaschine rund. Kleine Aluminiumstifte bilden die Markierungen. Durch schrittweise feinere Schleifgänge erhalten die Knöpfe schließlich ihre glänzende Oberfläche.
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KK01.jpg
@@ -364,7 +371,7 @@ build_steps:
         caption: Die erste Anprobe zeigt, ob die Knöpfe passen.
         alt: ''
   - title: Endmontage
-    description: "Bei der Endmontage füge ich die vorbereiteten Holzteile zusammen und stelle die elektrische Verbindung zur Saitenerdung her. Danach verlöte ich die Elektronik, montiere Typenschild, Stimmmechaniken und Tonabnehmer und besaite den Bass. Ein passender Sattel und die Gurtpins vervollständigen das Instrument. Bei einem Amateur-Gitarrenbauwettbewerb setzt sich der Bass schließlich gegen rund 20 Mitbewerber durch."
+    description: Bei der Endmontage füge ich die vorbereiteten Holzteile zusammen und stelle die elektrische Verbindung zur Saitenerdung her. Danach verlöte ich die Elektronik, montiere Typenschild, Stimmmechaniken und Tonabnehmer und besaite den Bass. Ein passender Sattel und die Gurtpins vervollständigen das Instrument. Bei einem Amateur-Gitarrenbauwettbewerb setzt sich der Bass schließlich gegen rund 20 Mitbewerber durch.
     display: gallery
     images:
       - src: /src/assets/images/guitars/kaizen-bass/KAA01.jpg
