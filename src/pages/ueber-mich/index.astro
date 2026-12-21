@@ -7,7 +7,40 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <!doctype html>
 <html lang="de">
-<head><Head title="Über mich | Grosche Guitars" description="Hintergrund und Idee des privaten Gitarrenbauprojekts Grosche Guitars." /></head>
+<head>
+  <Head title="Über mich | Grosche Guitars" description="Hintergrund und Idee des privaten Gitarrenbauprojekts Grosche Guitars." />
+  <style>
+    .about-photo {
+      float: right;
+      width: min(34%, 285px);
+      margin: .25rem .25rem 1.5rem 2rem;
+      padding: 11px 11px 15px;
+      background: #fff;
+      box-shadow: 0 12px 28px rgba(35, 29, 22, .22), 0 2px 5px rgba(35, 29, 22, .12);
+      transform: rotate(3deg);
+    }
+    .about-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .about-photo figcaption {
+      margin-top: 10px;
+      color: #77716a;
+      font-size: .72rem;
+      line-height: 1.35;
+      text-align: center;
+    }
+    @media (max-width: 640px) {
+      .about-photo {
+        float: none;
+        width: min(72%, 285px);
+        margin: 1.5rem auto 2rem;
+        transform: rotate(-2deg);
+      }
+    }
+  </style>
+</head>
 <body>
 <Header />
 <main class="editorial-page">
@@ -15,8 +48,13 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   <h1>Über das Projekt</h1>
   <p class="lead">Gitarrenbau ist für mich die Verbindung aus Handwerk, Neugier und Freude daran, eigene Lösungen zu entwickeln.</p>
   <div class="editorial-copy">
+    <figure class="about-photo">
+      <img src="data:image/webp;base64,B64" alt="Ein junger Gitarrenbauer arbeitet an einem selbstgebauten Instrument." loading="lazy" />
+      <figcaption>Die Begeisterung für den Instrumentenbau begleitet mich schon seit meiner Schulzeit.</figcaption>
+    </figure>
     <h2>Eine Werkstatt, viele Ideen</h2>
     <p>Grosche Guitars ist mein persönliches Gitarrenbauprojekt. Ich baue Instrumente aus Freude am Handwerk und an technischen Details – nicht als kommerzielle Gitarrenmarke, sondern als Hobby-Luthier mit dem Anspruch, eigene Ideen sorgfältig umzusetzen.</p>
+    <p>Das Interesse am Instrumentenbau hat mich schon sehr früh gepackt. Bereits während meiner Schulzeit habe ich angefangen, eigene Instrumente zu bauen. Aus der anfänglichen Neugier ist über die Jahre eine Leidenschaft für Holz, Konstruktion und handwerkliche Präzision geworden.</p>
     <p>Mich interessiert der gesamte Weg: die Auswahl und Bearbeitung der Hölzer, konstruktive Entscheidungen, die Entwicklung von Vorrichtungen, die Oberflächenbehandlung und schließlich das Setup. Nicht jeder Versuch führt direkt zum Ziel. Gerade aus diesen Erfahrungen entstehen oft die interessantesten Erkenntnisse.</p>
     <h2>Warum ich die Arbeit dokumentiere</h2>
     <p>Die Website ist mein Werkstattarchiv und zugleich eine Möglichkeit, Erfahrungen weiterzugeben. Bauberichte zeigen die Entstehung der Instrumente; im Werkstattbereich geht es um Hilfsmittel, Konstruktionen und technische Lösungen.</p>
