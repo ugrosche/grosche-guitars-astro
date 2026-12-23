@@ -3,8 +3,8 @@ import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 
 export default defineConfig({
-  site: 'https://ugrosche.github.io',
-  base: process.env.ASTRO_PREVIEW === '1' ? '/' : '/grosche-guitars-astro',
+  site: 'https://grosche-guitars.de',
+  base: '/',
 
   markdown: {
     remarkPlugins: [remarkMath],
