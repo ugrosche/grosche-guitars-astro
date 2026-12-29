@@ -123,4 +123,35 @@ build_steps:
       - src: /src/assets/images/guitars/graffiti/GH15.jpg
         caption: ''
         alt: ''
+  - title: Griffbrett
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/graffiti/GGB01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GGB02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GGB03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GGB04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GGB05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GGB06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GGB07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GGB08.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GGB09.jpg
+        caption: ''
+        alt: ''
 ---
