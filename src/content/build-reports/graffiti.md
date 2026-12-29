@@ -1,12 +1,80 @@
 ---
-title: "Graffiti"
-guitar: "graffiti"
+title: Graffiti
+guitar: graffiti
 order: 3
 year: 2022
-description: "Design Experimente"
+description: Design Experimente
 hero:
   src: /src/assets/images/guitars/graffiti/Graffiti.jpg
   alt: ''
   description: ''
-build_steps: []
+detail_hero: null
+build_steps:
+  - title: Korpus
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/graffiti/GB01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB08.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB09.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB10.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB11.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB12.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB13.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB14.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB15.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB16.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB17.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB18.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB19.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB20.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GB21.jpg
+        caption: ''
+        alt: ''
 ---
