@@ -220,4 +220,47 @@ build_steps:
       - src: /src/assets/images/guitars/graffiti/GC06.jpg
         caption: ''
         alt: ''
+  - title: Lackierung
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/graffiti/Varianten.png
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF08.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF09.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF10.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF11.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GF12.jpg
+        caption: ''
+        alt: ''
 ---
