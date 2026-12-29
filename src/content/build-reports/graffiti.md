@@ -77,4 +77,50 @@ build_steps:
       - src: /src/assets/images/guitars/graffiti/GB21.jpg
         caption: ''
         alt: ''
+  - title: Hals
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/graffiti/GH01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH08.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH10.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH11.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH12.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH13.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH14.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GH15.jpg
+        caption: ''
+        alt: ''
 ---
