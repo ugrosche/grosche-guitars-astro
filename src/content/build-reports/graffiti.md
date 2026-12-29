@@ -198,4 +198,26 @@ build_steps:
       - src: /src/assets/images/guitars/graffiti/GBR04.jpg
         caption: ''
         alt: ''
+  - title: Abdeckung
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/graffiti/GC01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GC02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GC03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GC04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GC05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GC06.jpg
+        caption: ''
+        alt: ''
 ---
