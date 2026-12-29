@@ -182,4 +182,20 @@ build_steps:
       - src: /src/assets/images/guitars/graffiti/GPU08.jpg
         caption: ''
         alt: ''
+  - title: Brücke
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/graffiti/GBR01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GBR02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GBR03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GBR04.jpg
+        caption: ''
+        alt: ''
 ---
