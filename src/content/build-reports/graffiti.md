@@ -263,4 +263,32 @@ build_steps:
       - src: /src/assets/images/guitars/graffiti/GF12.jpg
         caption: ''
         alt: ''
+  - title: Abschlußarbeiten
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/graffiti/GAA01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GAA02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GAA03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GAA04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GAA05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GAA06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GAA07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GAA08.jpg
+        caption: ''
+        alt: ''
 ---
