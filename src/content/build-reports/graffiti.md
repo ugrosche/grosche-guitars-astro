@@ -154,4 +154,32 @@ build_steps:
       - src: /src/assets/images/guitars/graffiti/GGB09.jpg
         caption: ''
         alt: ''
+  - title: Pickup
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/graffiti/GPU01.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GPU02.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GPU03.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GPU04.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GPU05.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GPU06.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GPU07.jpg
+        caption: ''
+        alt: ''
+      - src: /src/assets/images/guitars/graffiti/GPU08.jpg
+        caption: ''
+        alt: ''
 ---
