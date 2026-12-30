@@ -10,6 +10,13 @@ hero:
   description: ''
 detail_hero: null
 build_steps:
+  - title: Material
+    description: ''
+    display: gallery
+    images:
+      - src: /src/assets/images/guitars/graffiti/2020-05-03 14.13.38.jpg
+        caption: ausgangsmaterial für diese Gitarre sind eine Mahagoni-Treppenstufe, ein Stück schwarz gefärbter Bambus und Schnittreste von einem Vogelaugen-Ahorn Hals.
+        alt: ''
   - title: Korpus
     description: ''
     display: gallery
