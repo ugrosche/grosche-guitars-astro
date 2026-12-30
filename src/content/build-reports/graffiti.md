@@ -82,77 +82,77 @@ build_steps:
     display: gallery
     images:
       - src: /src/assets/images/guitars/graffiti/GH01.jpg
-        caption: ''
+        caption: Der Hals wird aus mehreren Streifen zusammengesetzt. Die wechselnde Schäftung der Teile bringt zusätzliche Stabilität.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH02.jpg
-        caption: ''
+        caption: Für dei Kopfplatte wurden weitere Ahorn-Reststücke benötigt. Nach dem Aushobeln der Kopfplattenschräge sieht man alte Wurmlöcher.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH03.jpg
-        caption: ''
+        caption: Aus diesen einfachen Bauteilen (Einschlagmutter, Madenschraube und Metallscheibe) baue ich eine Halswinkel-Verstellung.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH04.jpg
-        caption: ''
+        caption: Mutter und Schraube werden im Korpus montiert, die Schraube drückt auf die Platte im Hals (hier eine Münze).
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH05.jpg
-        caption: ''
+        caption: Von der Korpusrückseite sieht man nur das Loch der Madenschraube.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH06.jpg
-        caption: ''
+        caption: Dann wird der Hals auf Sollstärke gebracht.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH07.jpg
-        caption: ''
+        caption: Das Halsprofil wird mit Raspeln grob angelegt.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH08.jpg
-        caption: ''
+        caption: Das Profil kontrolliere ich mit Schablonen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH10.jpg
-        caption: ''
+        caption: Auf der Kopfplatten-Rückseite sind die Wurmlöcher bei der weiteren Bearbeitung nicht weggefallen. Ich habe sie mit Epoxy gefüllt.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH11.jpg
-        caption: ''
+        caption: Auf der Kopfplattenvorderseite wird noch ein Furnier aufgebracht.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH12.jpg
-        caption: ''
+        caption: Nach dem Lackieren bau ich ein magentisch gehaltenes Abdeckplättchen für die Halsstabschraube.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH13.jpg
-        caption: ''
+        caption: Den Sattel fertige ich aus Aluminium. Er wird mit zwei Stiften in Position gehalten.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH14.jpg
-        caption: ''
+        caption: Den Verlauf der Satteloberseite kann man mit einem halben Bleistift gut anzeichnen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GH15.jpg
-        caption: ''
+        caption: Vor dem Lackieren signiere ich den Hals an einer später verdeckten Stelle.
         alt: ''
   - title: Griffbrett
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/graffiti/GGB01.jpg
-        caption: ''
+        caption: Das Griffbrett besteht aus gefärbtem Bambus. Es bekommt ein Binding aus einem Alu-Blech-Streifen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GGB02.jpg
-        caption: ''
+        caption: Bie Bundschlitze sind gesägt und die Griffbrettwölbung eingeschliffen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GGB03.jpg
-        caption: ''
+        caption: Für die Bundmarkierungen nutze ich kleine Alu-Stücke, die ich aus einem Profilrest säge.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GGB04.jpg
-        caption: ''
+        caption: Nach dem Einkleben mit Epoxy feile ich die Markierungen plan. Die Feile ist an den Seiten mit Klebeband umwickelt, um das Griffbrett nicht zu beschädigen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GGB05.jpg
-        caption: ''
+        caption: Die Markierungen sind beigeschliffen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GGB06.jpg
-        caption: ''
+        caption: Das Griffbrett kann auf den Hals geleimt werden und dann die Halsform grob ausgesägt werden.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GGB07.jpg
-        caption: ''
+        caption: Da ich keine richtige Bundpresse besitze, nutze ich den Schraubstock mit einem montiertem Presstempel als Bundpresse.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GGB08.jpg
-        caption: ''
+        caption: Diese Lehre habe ich aus Aluminium gefertigt. Sie ist als "Fret-Rocker" käuflich erhältlich und hilft beim Abrichten der Bünde. Sie wird mit einer Kante über drei Bünde gelegt. Wenn sie wackeln kann, ist der mittlere Bund noch zu hoch.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GGB09.jpg
-        caption: ''
+        caption: Nach dem Abrichten werden die Bundenden etwas verrundet.
         alt: ''
   - title: Pickup
     description: ''
