@@ -203,22 +203,22 @@ build_steps:
     display: gallery
     images:
       - src: /src/assets/images/guitars/graffiti/GC01.jpg
-        caption: ''
+        caption: Die hintere Abdeckkappe wird auch aus dem schwarzen Bambus-Material gefertigt. Hier musste ich Reste zusammenleimen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GC02.jpg
-        caption: ''
+        caption: Auf der Abdeckung wird das Alu-Binding fortgeführt.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GC03.jpg
-        caption: ''
+        caption: Das Kleben von Alu gelingt nur mit Epoxy sicher.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GC04.jpg
-        caption: ''
+        caption: Ohen Kappe sieht es etwas unaufgeräumt aus.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GC05.jpg
-        caption: ''
+        caption: Die Kappe versteckt die Elektronik-Elemente und den Steg-Pickup.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GC06.jpg
-        caption: ''
+        caption: Die Löcher in der Kappe zeigen später an, welche Pickup-Spule gerade aktiv ist.
         alt: ''
   - title: Lackierung
     description: ''
