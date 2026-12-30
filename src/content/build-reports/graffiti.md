@@ -159,44 +159,44 @@ build_steps:
     display: gallery
     images:
       - src: /src/assets/images/guitars/graffiti/GPU01.jpg
-        caption: ''
+        caption: Für die Pickups verwende ich die Spulen von günstigen NoName-Humbuckern. Die Polschrauben und Magnete wurden entfernt und die Löcher der Polschrauben als Schlitze erweitert.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GPU02.jpg
-        caption: ''
+        caption: In die Spulen werden schmale Metallstreifen (sog. Blades) eingesetzt. Auf einer Grundplatte werden zuerst Neodym-Magnete aufgeklebt und dann die Spulen aufgesetzt.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GPU03.jpg
-        caption: ''
+        caption: Der Pickup soll sich optisch an das Griffbrett anpassen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GPU04.jpg
-        caption: ''
+        caption: Der Pickup sieht aus wie zwei weitere Bünde.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GPU05.jpg
-        caption: ''
+        caption: Die übrige Elektronik wird auf einer kleinen Metallplatte montiert, die hinter der Brücke eingebaut wird.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GPU06.jpg
-        caption: ''
+        caption: In den Korpus werden dafür kleine Sockel mit Halteschrauben eingeklebt
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GPU07.jpg
-        caption: ''
+        caption: So lässt sich die Montageplatte im Korpus befestigen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GPU08.jpg
-        caption: ''
+        caption: Bei der Probemontage passt alles.
         alt: ''
   - title: Brücke
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/graffiti/GBR01.jpg
-        caption: ''
+        caption: Die Brücke erstelel ich mit Saitenreitern aus einer anderen Brücke und einer angefertigten Grundplatte. Die Grundplatte wird aus Edelstahl gesägt.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GBR02.jpg
-        caption: ''
+        caption: Mit den montierten Reitern erkennt man schon den schrägen Verlauf der Fächerbundierung.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GBR03.jpg
-        caption: ''
+        caption: Die Saiten werden durch den Korpus geführt. Damit sie sich nicht and Knickstelle der Brücke ins Holz fressen, lege ich dort eine kleine Metallstange ein.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GBR04.jpg
-        caption: ''
+        caption: So laufen die Saiten später über diese Metallstange.
         alt: ''
   - title: Abdeckung
     description: ''
