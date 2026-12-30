@@ -225,70 +225,70 @@ build_steps:
     display: gallery
     images:
       - src: /src/assets/images/guitars/graffiti/Varianten.png
-        caption: ''
+        caption: Der Preojtname "Graffiti" ist entstnaden, da ursprünglich eine andere Lackierung geplant war. Nach einigen Versuchen und Überlegungen bin ich zu der schlichten einfarbigen Lackierung übergegangen, um das Augenmerk nicht zu sehr von der Form und den restlichen Gestaltungselementen abzulenken.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF01.jpg
-        caption: ''
+        caption: Als Grundierung habe ich eine Schickt Epoxy-Harz aufgerollt.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF02.jpg
-        caption: ''
+        caption: Nach Schleifen kommt die Grundierung. Da ich keine Lackiervorrichtungen habe, erledige ich das im Garten mit Sprühdosen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF03.jpg
-        caption: ''
+        caption: Hier kommt das Body-Shaping bereits gut zur Geltung.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF04.jpg
-        caption: ''
+        caption: Nach der Grundierung wird eine Schicht schwarzer Decklack aufgetragen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF05.jpg
-        caption: ''
+        caption: Über den Decklack wollte ich eine weitere Schickt Epoxy-Harz als Schutzschicht aufbringen. Durch eine Unverträglichkeit gab es eine Art Ledernarbung. Das ist zwar ein sehr interessantes Finnish, aber hier nicht gewollt.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF06.jpg
-        caption: ''
+        caption: Der bisherige Lackaufbau muss wieder entfernt werden.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF07.jpg
-        caption: ''
+        caption: Dann gibt es eine neue Epoxy-Grundierung.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF08.jpg
-        caption: ''
+        caption: Diesmal gibt es eine weiße Schicht Decklack.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF09.jpg
-        caption: ''
+        caption: Nach zwei Schichten Klarlack sieht das Ergebnis stelleweise schon sehr gut aus.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF10.jpg
-        caption: ''
+        caption: Für einen Hochglanz auf der gesamte Fläche gibt es aber noch einiges an Schleifarbeit.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF11.jpg
-        caption: ''
+        caption: Nach dem Schleifen wird zunächst mit Polierpaste und danach mit Poliermilch bis zum Hochglanz garbeitet.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GF12.jpg
-        caption: ''
+        caption: Der erste optische Eindruck des fertigen Instruments überzeugt mich.
         alt: ''
   - title: Abschlußarbeiten
     description: ''
     display: gallery
     images:
       - src: /src/assets/images/guitars/graffiti/GAA01.jpg
-        caption: ''
+        caption: Mit der Montage der Mechaniken ist man auf der Zielgeraden.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GAA02.jpg
-        caption: ''
+        caption: Die Elektronik wird nach Plan verlötet
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GAA03.jpg
-        caption: ''
+        caption: Die Verbindung zu den Pickups und die Kondensatoren des C-Switch werden aus Platzgründen auf kleine Hilfsplatinen ausgelagert.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GAA04.jpg
-        caption: ''
+        caption: Die weißen Stellen auf den Drehknöpfen diene später als optische Kontrolle der Schalterstellungen.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GAA05.jpg
-        caption: ''
+        caption: Die erste Montage.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GAA06.jpg
-        caption: ''
+        caption: Mit der Besaitung wird die Elektronik getestet.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GAA07.jpg
-        caption: ''
+        caption: Die Standard-Gurtpins passen nicht an den Korpus. Daher fertige ich eigen aus einer Kunststofftange. Für eine zentrierte Bohrung spann ich ein Stück in die Bohrmaschine und befestige den Bohrer unterhalb.
         alt: ''
       - src: /src/assets/images/guitars/graffiti/GAA08.jpg
-        caption: ''
+        caption: Mit der Nut sind eie Gutpins kompatibel zu den üblichen Security-Locks.
         alt: ''
 ---
