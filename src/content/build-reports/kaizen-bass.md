@@ -3,7 +3,7 @@ title: Kaizen Bass
 guitar: kaizen-bass
 order: 2
 year: 2019
-description: Ein eigenständig gestalteter E-Bass mit markanter Keilform und ungewöhnlicher Fächerbundierung. Khaya-Mahagoni, Vogelaugenahorn und schwarz gefärbter Bambus verbinden sich mit zahlreichen selbst entwickelten Details.
+description: "Ein eigenständig gestalteter E-Bass mit markanter Keilform und ungewöhnlicher Fächerbundierung. Khaya-Mahagoni, Vogelaugenahorn und schwarz gefärbter Bambus verbinden sich mit zahlreichen selbst entwickelten Details."
 hero:
   src: /src/assets/images/guitars/kaizen-bass/Kaizen.jpg
   alt: Das Material für den Bass und die Startnummer für einen Bauwettbewerb
