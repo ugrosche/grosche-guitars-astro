@@ -2,7 +2,7 @@
 title: Fuge
 order: 4
 year: 2023
-description: Akustikgitarre mit versetztem Schallloch
+description: ''
 hero:
   src: /src/assets/images/guitars/fuge/Fuge2.jpg
   alt: ''
@@ -47,3 +47,5 @@ gallery:
     alt: ''
 build_steps: []
 ---
+
+Bei meiner ersten akustischen Gitarre wollte ich ein paar Konzepte ausprobieren. Neben der  Korpusform gibt es eine Armauflage und eine offene Kopfplatte und ein mehrlagiges Binding. Die Stegform ist ein Eigenentwurf. Die Korpusform ist von der Fugue von LHT Guitars ausgeliehen, daher auch der Name. Als Material kommen wurde hauptsächlich eine aufgesägte Mahagoni-Treppensufe eingesetzt. Die Decke besteht aus Resten von Alpenfichte und das Griffbrett aus schwarz gefärbtem Bambus. Das Finnish ist eine Schellack-Politur.
