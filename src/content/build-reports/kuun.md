@@ -3,7 +3,7 @@ title: Graveyard Oak
 guitar: kuun
 order: 5
 year: 2025
-description: Handliche Wohnzimmer-Gitarre aus Hölzern mit Vorgeschichte
+description: Eine kompakte Wohnzimmer- und Übungsgitarre aus dem Eichenholz ehemaliger Grabkreuze. Dunkel gebeizte Eiche trifft auf helles Bambusgriffbrett und einen passenden Steg – ein persönliches Instrument mit ungewöhnlicher Materialgeschichte.
 hero:
   src: /src/assets/images/guitars/kuun/Kuun.jpg
   alt: ''
