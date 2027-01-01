@@ -50,7 +50,7 @@ build_steps: []
 
 ## Gestaltung und Konzept
 
-Die Fuge ist meine erste Akustikgitarre. Bei diesem Instrument wollte ich verschiedene eigene Ideen und Konstruktionsdetails ausprobieren. Neben der besonderen Korpusform gehören dazu eine integrierte Armauflage, eine offene Kopfplatte und ein mehrlagiges Binding. Die Form des Korpus ist an die Fugue von LHT Guitars angelehnt – daher auch der Name des Instruments.
+Die Fuge ist meine erste Akustikgitarre. Bei diesem Instrument wollte ich verschiedene eigene Ideen und Konstruktionsdetails ausprobieren. Neben der besonderen Korpusform gehören dazu eine integrierte Armauflage, eine offene Kopfplatte und ein mehrlagiges Binding. Die Form des Korpus ist an die Archtop-Gitarre Fugue von LHT Guitars angelehnt – daher auch der Name des Instruments.
 
 ## Konstruktion und Materialien
 
